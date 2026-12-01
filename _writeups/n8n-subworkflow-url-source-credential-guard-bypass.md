@@ -3,7 +3,7 @@ title: "n8n: URL-Sourced Sub-workflows Bypass the Credential Guard"
 date: 2026-10-14
 target: "n8n-io/n8n (Execute Sub-workflow node)"
 severity: Medium
-identifier: "GHSA-8crx-5h96-q72q"
+identifier: "CVE-2026-118675"
 advisory_url: "https://github.com/n8n-io/n8n/security/advisories/GHSA-8crx-5h96-q72q"
 summary: "n8n's save-time credential guard for shared workflows inspects what a node contains. An Execute Sub-workflow node that loads its content from a URL or a local file contains nothing to inspect, so it passes untouched, and the fetched document's credential references resolve in the shared workflow's project at run time. Fixed in 1.123.85, 2.43.5 and 2.44.1 by refusing uninspectable sources for editors without full credential access."
 ---
@@ -140,6 +140,6 @@ a user who can use every credential behave as before. For everyone else:
 
 ## References
 
-- [GHSA-8crx-5h96-q72q](https://github.com/n8n-io/n8n/security/advisories/GHSA-8crx-5h96-q72q)
+- [GHSA-8crx-5h96-q72q](https://github.com/n8n-io/n8n/security/advisories/GHSA-8crx-5h96-q72q), [CVE-2026-118675](https://www.cve.org/CVERecord?id=CVE-2026-118675)
 - [GHSA-cj9h-qx8g-pq2g](https://github.com/n8n-io/n8n/security/advisories/GHSA-cj9h-qx8g-pq2g), [GHSA-r6g9-5cpp-ppwr](https://github.com/n8n-io/n8n/security/advisories/GHSA-r6g9-5cpp-ppwr), [GHSA-x25p-9mr6-cwgp](https://github.com/n8n-io/n8n/security/advisories/GHSA-x25p-9mr6-cwgp): earlier fixes on the same guard
 - [GHSA-866p-xg8v-g2q7](https://github.com/n8n-io/n8n/security/advisories/GHSA-866p-xg8v-g2q7): the id and policy handling for code-sourced sub-workflows

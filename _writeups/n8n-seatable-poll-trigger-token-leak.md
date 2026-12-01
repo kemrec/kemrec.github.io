@@ -3,7 +3,7 @@ title: "n8n: SeaTable Poll-Trigger Error Data Leaks the Plaintext API Token"
 date: 2026-10-14
 target: "n8n-io/n8n (SeaTable node, v1 and v2)"
 severity: Medium
-identifier: "GHSA-crfj-5wv6-8v86"
+identifier: "CVE-2026-118647"
 advisory_url: "https://github.com/n8n-io/n8n/security/advisories/GHSA-crfj-5wv6-8v86"
 summary: "The SeaTable node's access-token helper called the raw HTTP helper with the API token in an Authorization header and no error wrapping. When the poll trigger's token request failed, the raw error, headers included, was persisted verbatim into the error execution. Any user who can read the workflow's executions, but not the credential, could recover the token. Fixed in 1.123.85, 2.43.5 and 2.44.1."
 ---
@@ -106,5 +106,5 @@ does, in both v1 and v2. n8n 1.123.85, 2.43.5 and 2.44.1 carry that change.
 
 ## References
 
-- [GHSA-crfj-5wv6-8v86](https://github.com/n8n-io/n8n/security/advisories/GHSA-crfj-5wv6-8v86)
+- [GHSA-crfj-5wv6-8v86](https://github.com/n8n-io/n8n/security/advisories/GHSA-crfj-5wv6-8v86), [CVE-2026-118647](https://www.cve.org/CVERecord?id=CVE-2026-118647)
 - [GHSA-vrv8-j27g-g7cr](https://github.com/n8n-io/n8n/security/advisories/GHSA-vrv8-j27g-g7cr): the earlier fix for the same class in the regular execution path
