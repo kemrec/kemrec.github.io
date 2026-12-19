@@ -1,0 +1,289 @@
+<!doctype html>
+<!--
+  Signal Brief — self-training daily security brief.
+  Standalone static page (no Jekyll front matter, so Liquid never touches the JS).
+  Data: ./brief.json, rebuilt daily by .github/workflows/signal-brief.yml.
+  Votes + learned topic weights live only in this browser (localStorage).
+-->
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Signal Brief</title>
+<style>
+  :root{
+    --bg:#0b0e14; --bg-elevated:#11151c; --border:#1f2530;
+    --text:#c9d1d9; --text-dim:#8b949e;
+    --accent:#39d98a; --accent-dim:#22553a;
+    --danger:#ff6b6b; --high:#ff9a6b; --warning:#e3b341;
+    --mono:"JetBrains Mono","Fira Code",ui-monospace,SFMono-Regular,Menlo,Consolas,monospace;
+    --sans:-apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,Helvetica,Arial,sans-serif;
+    --max:960px;
+  }
+  *{box-sizing:border-box}
+  html,body{margin:0;padding:0}
+  body{background:var(--bg);color:var(--text);font-family:var(--sans);
+       line-height:1.5;-webkit-font-smoothing:antialiased}
+  a{color:var(--accent);text-decoration:none}
+  a:hover{text-decoration:underline}
+  .wrap{max-width:var(--max);margin:0 auto;padding:28px 16px 64px}
+  header h1{font-family:var(--mono);font-size:1.5rem;margin:0 0 4px}
+  header h1 .p{color:var(--accent)}
+  .sub{color:var(--text-dim);font-size:.9rem;margin:0}
+  .meta{color:var(--text-dim);font-size:.78rem;font-family:var(--mono);margin-top:8px}
+  .learned{background:var(--bg-elevated);border:1px solid var(--border);border-radius:8px;
+           padding:10px 12px;margin:16px 0;font-size:.82rem}
+  .learned .lbl{color:var(--text-dim);font-family:var(--mono);margin-right:6px}
+  .chip{display:inline-block;font-family:var(--mono);font-size:.72rem;padding:1px 7px;
+        border:1px solid var(--border);border-radius:999px;margin:2px 4px 2px 0;color:var(--text-dim)}
+  .chip.up{color:var(--accent);border-color:var(--accent-dim)}
+  .chip.down{color:var(--danger);border-color:#5a2a2a}
+  .tabs{display:flex;flex-wrap:wrap;gap:6px;margin:18px 0 8px;border-bottom:1px solid var(--border);padding-bottom:10px}
+  .tab{font-family:var(--mono);font-size:.8rem;background:none;border:1px solid var(--border);
+       color:var(--text-dim);padding:5px 11px;border-radius:7px;cursor:pointer}
+  .tab:hover{color:var(--text)}
+  .tab.active{color:var(--bg);background:var(--accent);border-color:var(--accent);font-weight:600}
+  .tab .n{opacity:.7;font-size:.72rem}
+  .toolbar{display:flex;gap:8px;flex-wrap:wrap;margin:6px 0 2px}
+  .btn{font-family:var(--mono);font-size:.74rem;background:var(--bg-elevated);border:1px solid var(--border);
+       color:var(--text-dim);padding:4px 10px;border-radius:6px;cursor:pointer}
+  .btn:hover{color:var(--text);border-color:var(--text-dim)}
+  .item{background:var(--bg-elevated);border:1px solid var(--border);border-radius:9px;
+        padding:13px 14px;margin:10px 0;display:flex;gap:12px}
+  .item.voted-up{border-color:var(--accent-dim)}
+  .item.voted-down{opacity:.55}
+  .votes{display:flex;flex-direction:column;gap:4px;align-items:center;flex:0 0 auto}
+  .vote{font-family:var(--mono);background:none;border:1px solid var(--border);color:var(--text-dim);
+        width:32px;height:30px;border-radius:6px;cursor:pointer;font-size:.95rem;line-height:1}
+  .vote.up.on{color:var(--accent);border-color:var(--accent)}
+  .vote.down.on{color:var(--danger);border-color:var(--danger)}
+  .vote:hover{color:var(--text)}
+  .body{flex:1;min-width:0}
+  .row1{display:flex;align-items:center;gap:8px;flex-wrap:wrap;margin-bottom:3px}
+  .badge{font-family:var(--mono);font-size:.64rem;text-transform:uppercase;letter-spacing:.04em;
+         padding:1px 6px;border:1px solid var(--border);border-radius:4px;color:var(--text-dim)}
+  .badge.crit{color:var(--danger);border-color:var(--danger)}
+  .badge.high{color:var(--high);border-color:var(--high)}
+  .badge.med{color:var(--warning);border-color:var(--warning)}
+  .src{font-family:var(--mono);font-size:.66rem;color:var(--accent);text-transform:uppercase}
+  .date{font-family:var(--mono);font-size:.68rem;color:var(--text-dim);margin-left:auto}
+  .title{font-size:.98rem;font-weight:600;margin:1px 0 4px;color:var(--text)}
+  .item:hover .title{color:var(--accent)}
+  .sum{font-size:.84rem;color:var(--text-dim);margin:0 0 7px}
+  .why{font-family:var(--mono);font-size:.7rem;color:var(--accent);margin-bottom:5px}
+  .topics{line-height:1.9}
+  .empty{color:var(--text-dim);text-align:center;padding:40px 0;font-family:var(--mono)}
+  /* X filter reference tab */
+  .ref h2{font-family:var(--mono);font-size:1rem;color:var(--accent);margin:22px 0 8px}
+  .ref .card{background:var(--bg-elevated);border:1px solid var(--border);border-radius:8px;padding:12px 14px;margin:8px 0}
+  .ref .q{margin:6px 0;font-size:.9rem}
+  .ref .q b{color:var(--accent);font-family:var(--mono);margin-right:6px}
+  .ref code{font-family:var(--mono);font-size:.8rem;color:var(--high);background:#0008;padding:1px 5px;border-radius:4px}
+  .ref .muted{color:var(--text-dim);font-size:.82rem}
+  footer{margin-top:40px;color:var(--text-dim);font-size:.75rem;font-family:var(--mono);text-align:center}
+  @media (max-width:520px){ .item{padding:11px} .date{margin-left:0} }
+</style>
+</head>
+<body>
+<div class="wrap">
+  <header>
+    <h1><span class="p">&gt;</span> signal brief</h1>
+    <p class="sub">ICS/OT &middot; AI security &middot; red teaming. Noise filtered to three questions; it learns from your votes.</p>
+    <p class="meta" id="meta">loading…</p>
+  </header>
+
+  <div class="learned" id="learned" hidden></div>
+
+  <div class="tabs" id="tabs"></div>
+
+  <div class="toolbar" id="toolbar" hidden>
+    <button class="btn" id="exportBtn">⇩ export votes</button>
+    <button class="btn" id="importBtn">⇧ import</button>
+    <input type="file" id="importFile" accept="application/json" hidden>
+    <button class="btn" id="resetBtn">reset learning</button>
+  </div>
+
+  <div id="list"></div>
+
+  <footer>
+    Signal Brief &middot; rebuilt daily from CISA KEV + ICS advisories, arXiv cs.CR, AI red-team &amp; research feeds.<br>
+    Votes stay in this browser only. <span id="gen"></span>
+  </footer>
+</div>
+
+<script>
+"use strict";
+// ===================== EDITABLE STATIC REFERENCE (X Filter tab) =============
+// Your own reference. The daily feed is gated by the three questions below
+// (read live from brief.json); these two blocks are display-only notes.
+const X_SEARCHES = [
+  { label: "ICS/OT exploited", q: '(ICS OR SCADA OR PLC OR OT security) (exploit OR PoC OR advisory) min_faves:15 -giveaway' },
+  { label: "LLM/agent red team", q: '(prompt injection OR jailbreak OR "agent security" OR MCP) (bypass OR PoC) min_faves:25 lang:en' },
+];
+const HYPE_MUTE = ["game changer","changes everything","mind-blowing","🚀 the future","10x","must-read",
+                   "wrapper","vibe","AGI is here","this one trick"];
+// ===========================================================================
+
+const KEY = "signalbrief.v1";
+const SRC_LABEL = { kev:"KEV", cisa:"ICS-CERT", arxiv:"arXiv", airt:"AI Red Team", blog:"Research" };
+const SEV = { crit:3, high:2, med:1 };
+const WCLAMP = 4, WSTEP = 0.5;
+
+let DATA = { items:[], meta:{questions:[]}, generated:"" };
+let state = load();
+let tab = "brief";
+
+function load(){
+  try{ const s = JSON.parse(localStorage.getItem(KEY)); if(s&&s.weights&&s.votes) return s; }catch(e){}
+  return { weights:{}, votes:{} };
+}
+function save(){ try{ localStorage.setItem(KEY, JSON.stringify(state)); }catch(e){} }
+function clamp(v,a,b){ return Math.max(a, Math.min(b, v)); }
+
+function daysOld(d){ const t=new Date(d+"T00:00:00Z").getTime(); if(isNaN(t)) return 999; return (Date.now()-t)/86400000; }
+function freshness(it){ return clamp(5 - daysOld(it.date), 0, 5); }        // 0..5, last 5 days
+function learned(it){ const ts=it.topics||[]; if(!ts.length) return 0;
+  let s=0; for(const t of ts) s+=(state.weights[t]||0); return s/ts.length; } // avg topic weight
+function score(it){
+  const v = state.votes[it.id]||0;
+  const vote = v>0 ? 4 : v<0 ? -6 : 0;                                       // direct vote: up +4, down -6
+  return freshness(it) + (SEV[it.sev]||1) + learned(it)*3 + vote;
+}
+
+function vote(it, dir){
+  const cur = state.votes[it.id]||0;
+  const next = cur===dir ? 0 : dir;                 // click same arrow again = undo
+  const delta = (next - cur) * WSTEP;               // reverses cleanly on undo
+  state.votes[it.id] = next;
+  for(const t of (it.topics||[])) state.weights[t] = clamp((state.weights[t]||0)+delta, -WCLAMP, WCLAMP);
+  if(next===0) delete state.votes[it.id];
+  save(); render();
+}
+
+function esc(s){ return (s||"").replace(/[&<>"]/g, c=>({ "&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;" }[c])); }
+
+function topicChips(it){
+  return (it.topics||[]).map(t=>{
+    const w = state.weights[t]||0;
+    const cls = w>0.01 ? "chip up" : w<-0.01 ? "chip down" : "chip";
+    return `<span class="${cls}">${esc(t)}</span>`;
+  }).join("");
+}
+
+function itemCard(it){
+  const v = state.votes[it.id]||0;
+  const cls = v>0 ? " voted-up" : v<0 ? " voted-down" : "";
+  const why = (it.why||[]).join(" &middot; ");
+  return `<div class="item${cls}">
+    <div class="votes">
+      <button class="vote up${v>0?" on":""}" title="useful" data-id="${it.id}" data-dir="1">▲</button>
+      <button class="vote down${v<0?" on":""}" title="noise" data-id="${it.id}" data-dir="-1">▽</button>
+    </div>
+    <div class="body">
+      <div class="row1">
+        <span class="badge ${esc(it.sev)}">${esc(it.sev)}</span>
+        <span class="src">${esc(SRC_LABEL[it.src]||it.src)}</span>
+        <span class="date">${esc(it.date)}</span>
+      </div>
+      <div class="title"><a href="${esc(it.url)}" target="_blank" rel="noopener">${esc(it.title)}</a></div>
+      ${it.sum?`<p class="sum">${esc(it.sum)}</p>`:""}
+      ${why?`<div class="why">✓ ${why}</div>`:""}
+      <div class="topics">${topicChips(it)}</div>
+    </div>
+  </div>`;
+}
+
+function renderLearned(){
+  const el = document.getElementById("learned");
+  const ws = Object.entries(state.weights).filter(([_,w])=>Math.abs(w)>=0.01);
+  if(!ws.length){ el.hidden=true; return; }
+  ws.sort((a,b)=>b[1]-a[1]);
+  const up = ws.filter(([_,w])=>w>0).slice(0,8).map(([t,w])=>`<span class="chip up">${esc(t)} +${w.toFixed(1)}</span>`).join("");
+  const down = ws.filter(([_,w])=>w<0).slice(-8).map(([t,w])=>`<span class="chip down">${esc(t)} ${w.toFixed(1)}</span>`).join("");
+  el.innerHTML = `<span class="lbl">learned:</span>${up}${down||'<span class="chip">no muted topics yet</span>'}`;
+  el.hidden=false;
+}
+
+function renderTabs(){
+  const counts = {}; for(const it of DATA.items) counts[it.src]=(counts[it.src]||0)+1;
+  const order = ["brief","kev","cisa","arxiv","airt","blog","xfilter"];
+  const lbl = { brief:"Brief", kev:"KEV", cisa:"ICS-CERT", arxiv:"arXiv", airt:"AI Red Team", blog:"Research", xfilter:"🔍 X Filter" };
+  document.getElementById("tabs").innerHTML = order.map(k=>{
+    const n = k==="brief" ? DATA.items.length : (counts[k]!==undefined ? counts[k] : "");
+    const nn = (k!=="xfilter" && n!=="") ? ` <span class="n">${n}</span>` : "";
+    return `<button class="tab${tab===k?" active":""}" data-tab="${k}">${lbl[k]}${nn}</button>`;
+  }).join("");
+}
+
+function renderRefTab(){
+  const qs = (DATA.meta.questions||[]).map((q,i)=>
+    `<div class="q"><b>Q${i+1}</b>${esc(q.q)}</div>`).join("") || '<div class="muted">no questions in brief.json</div>';
+  const xs = X_SEARCHES.map(x=>
+    `<div class="q"><b>${esc(x.label)}</b><br><code>${esc(x.q)}</code></div>`).join("");
+  const mute = HYPE_MUTE.map(w=>`<span class="chip down">${esc(w)}</span>`).join("");
+  return `<div class="ref">
+    <h2>Three-question core filter</h2>
+    <p class="muted">Every feed item must answer yes to at least one. Items that answer none never reach the brief.</p>
+    <div class="card">${qs}</div>
+    <h2>Saved X / search queries</h2>
+    <div class="card">${xs}</div>
+    <h2>Hype words to mute</h2>
+    <div class="card">${mute}</div>
+  </div>`;
+}
+
+function render(){
+  renderTabs();
+  renderLearned();
+  const list = document.getElementById("list");
+  if(tab==="xfilter"){ list.innerHTML = renderRefTab(); return; }
+  let items = tab==="brief" ? DATA.items.slice() : DATA.items.filter(it=>it.src===tab);
+  items.sort((a,b)=>score(b)-score(a));
+  list.innerHTML = items.length ? items.map(itemCard).join("")
+    : `<div class="empty">nothing here yet — the daily build will fill it.</div>`;
+}
+
+// events (delegated)
+document.getElementById("tabs").addEventListener("click", e=>{
+  const b=e.target.closest(".tab"); if(!b) return; tab=b.dataset.tab; render();
+});
+document.getElementById("list").addEventListener("click", e=>{
+  const b=e.target.closest(".vote"); if(!b) return;
+  const it = DATA.items.find(x=>x.id===b.dataset.id); if(it) vote(it, +b.dataset.dir);
+});
+document.getElementById("exportBtn").addEventListener("click", ()=>{
+  const blob = new Blob([JSON.stringify(state,null,1)], {type:"application/json"});
+  const a=document.createElement("a"); a.href=URL.createObjectURL(blob);
+  a.download="signalbrief-votes-"+new Date().toISOString().slice(0,10)+".json";
+  document.body.appendChild(a); a.click(); a.remove(); URL.revokeObjectURL(a.href);
+});
+document.getElementById("importBtn").addEventListener("click", ()=>document.getElementById("importFile").click());
+document.getElementById("importFile").addEventListener("change", e=>{
+  const f=e.target.files[0]; if(!f) return;
+  const r=new FileReader();
+  r.onload=()=>{ try{ const s=JSON.parse(r.result);
+    if(s.weights&&s.votes){ state=s; save(); render(); } else alert("not a Signal Brief export");
+  }catch(err){ alert("invalid JSON"); } };
+  r.readAsText(f); e.target.value="";
+});
+document.getElementById("resetBtn").addEventListener("click", ()=>{
+  if(confirm("Clear all learned weights and votes in this browser?")){ state={weights:{},votes:{}}; save(); render(); }
+});
+
+// boot
+fetch("./brief.json?_="+Date.now()).then(r=>r.json()).then(d=>{
+  DATA = d; DATA.items = DATA.items||[]; DATA.meta = DATA.meta||{questions:[]};
+  const c = DATA.meta.counts||{};
+  const parts = Object.keys(c).map(k=>`${SRC_LABEL[k]||k} ${c[k]}`).join("  ");
+  document.getElementById("meta").textContent = `${DATA.items.length} items  ·  ${parts}`;
+  document.getElementById("gen").textContent = DATA.generated ? ("built "+DATA.generated.replace("T"," ").replace("+00:00"," UTC")) : "";
+  document.getElementById("toolbar").hidden = false;
+  render();
+}).catch(err=>{
+  document.getElementById("meta").textContent = "could not load brief.json";
+  document.getElementById("list").innerHTML = `<div class="empty">brief.json not available yet.<br>It is generated by the daily GitHub Action.</div>`;
+  renderTabs();
+});
+</script>
+</body>
+</html>

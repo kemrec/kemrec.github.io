@@ -1,0 +1,42 @@
+name: signal-brief
+
+# Rebuilds signal/brief.json from the security feeds once a day and commits it.
+# The legacy GitHub Pages build redeploys on that commit, so the static page at
+# /signal/ serves fresh data. Votes/learning are client-side and untouched here.
+
+on:
+  schedule:
+    - cron: "0 6 * * *"      # 06:00 UTC daily (~09:00 Europe/Istanbul)
+  workflow_dispatch: {}       # allow manual runs from the Actions tab
+
+permissions:
+  contents: write
+
+concurrency:
+  group: signal-brief
+  cancel-in-progress: false
+
+jobs:
+  build:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+
+      - name: Build brief.json
+        run: python3 .github/scripts/signalbrief_fetch.py
+
+      - name: Commit if changed
+        run: |
+          git config user.name  "signal-brief[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          if git diff --quiet -- signal/brief.json; then
+            echo "no change in brief.json"
+            exit 0
+          fi
+          git add signal/brief.json
+          git commit -m "signal-brief: refresh $(date -u +%Y-%m-%d) [skip ci]"
+          git push
