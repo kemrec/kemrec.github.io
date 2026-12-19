@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-19T16:56:30+00:00",
+ "generated": "2026-12-19T17:12:46+00:00",
  "meta": {
   "questions": [
    {
@@ -23,7 +23,7 @@
    "cisa": 18,
    "arxiv": 18,
    "airt": 3,
-   "blog": 4
+   "blog": 18
   }
  },
  "items": [
@@ -839,6 +839,116 @@
   {
    "src": "blog",
    "sev": "high",
+   "title": "Outpacing a Zero-Day Outbreak: How Continuous Red Teaming Contained the NemesIIS Threat",
+   "sum": "Trevor O'Donnal is Vector Command Pod 2 Lead at Rapid7. When the NemesIIS vulnerability was disclosed overnight on December 9, security leaders worldwide woke up to a worst-case scenario. A single, specially crafted request to a public-facing Microsoft IIS web server gave attackers trivial remote code execution. Within",
+   "topics": [
+    "adversarial",
+    "red-team",
+    "offensive",
+    "c2",
+    "exploit",
+    "zero-day"
+   ],
+   "why": [
+    "AI / LLM attack & defense",
+    "Red-team & lab velocity"
+   ],
+   "date": "2026-12-17",
+   "url": "https://www.rapid7.com/blog/post/so-outpacing-zero-day-outbreaks-continuous-red-teaming-contained-nemesiis-threat",
+   "id": "4e97ab9432b6"
+  },
+  {
+   "src": "blog",
+   "sev": "high",
+   "title": "Four Roads to Root: Local Privilege Escalation in Zimbra (Part 4)",
+   "sum": "Overview Rapid7 reported more than 80 vulnerabilities during its assessment of Zimbra Collaboration Suite (ZCS). Part 1 covered account compromise, email impersonation and unauthorized mailbox access, while Part 2 followed malicious email into the signed-in web client. Part 3 examined Zimbra's document services and rea",
+   "topics": [
+    "exploit",
+    "rce",
+    "privilege-escalation",
+    "payload"
+   ],
+   "why": [
+    "Red-team & lab velocity"
+   ],
+   "date": "2026-12-17",
+   "url": "https://www.rapid7.com/blog/post/ve-zimbra-privilege-escalation-and-email-to-root-part-4",
+   "id": "b51bec222659"
+  },
+  {
+   "src": "blog",
+   "sev": "high",
+   "title": "CVE-2026-131524, Critical RCE Vulnerability in Cisco ASA and FTD",
+   "sum": "Overview On December 16, 2026, Cisco confirmed active exploitation of CVE-2026-131524 , a critical remote code execution (RCE) vulnerability in the VPN web server shared by Cisco Secure Firewall Adaptive Security Appliance (ASA) Software and Cisco Secure Firewall Threat Defense (FTD) Software. Cisco’s Product Security ",
+   "topics": [
+    "rce"
+   ],
+   "why": [
+    "Red-team & lab velocity"
+   ],
+   "date": "2026-12-16",
+   "url": "https://www.rapid7.com/blog/post/etr-cve-2026-131524-critical-rce-vulnerability-in-cisco-asa-and-ftd",
+   "id": "706f70b714d0"
+  },
+  {
+   "src": "blog",
+   "sev": "high",
+   "title": "Test AI Systems from msfconsole: Metasploit Meets NVIDIA garak",
+   "sum": "If you already test networks with Metasploit , you can now test the AI services running on them from the same console. A new Metasploit plugin connects the framework to NVIDIA garak , the open-source LLM vulnerability scanner. You discover an AI endpoint, run garak probes against it, and keep the results in the Metaspl",
+   "topics": [
+    "prompt-injection",
+    "jailbreak",
+    "llm",
+    "guardrail",
+    "exploit",
+    "evasion"
+   ],
+   "why": [
+    "AI / LLM attack & defense",
+    "Red-team & lab velocity"
+   ],
+   "date": "2026-12-16",
+   "url": "https://www.rapid7.com/blog/post/ai-test-systems-from-metasploit-msfconsole-nvidia-garak",
+   "id": "37178b119d50"
+  },
+  {
+   "src": "blog",
+   "sev": "high",
+   "title": "Exploit-Agnostic WebShell Detections: How Rapid7 Caught NemesIIS (CVE-2026-142748) on Day Zero",
+   "sum": "Overview On December 8, 2026, Microsoft published a security advisory for CVE-2026-142748 (NemesIIS), a critical unauthenticated remote code execution vulnerability affecting ASP.NET on Microsoft .NET Framework (CVSSv3.1 9.8, CWE-94). Following reports of in-the-wild exploitation on December 9 and its addition to the C",
+   "topics": [
+    "exploit",
+    "rce",
+    "payload",
+    "post-exploitation",
+    "initial-access",
+    "detection-engineering"
+   ],
+   "why": [
+    "Red-team & lab velocity"
+   ],
+   "date": "2026-12-11",
+   "url": "https://www.rapid7.com/blog/post/ra-exploit-agnostic-webshell-detections-how-rapid7-caught-nemesiis-cve-2026-142748-on-day-zero",
+   "id": "7acaecad4042"
+  },
+  {
+   "src": "blog",
+   "sev": "high",
+   "title": "2027 Cybersecurity Predictions: AI, Attackers, and Exposure",
+   "sum": "As AI gains more authority inside organizations and accelerates vulnerability discovery, security leaders face decisions that reach well beyond adopting new technology. They need to establish what automated systems can do, recognize attacks carried out through legitimate access, and respond to emerging vulnerabilities ",
+   "topics": [
+    "exploit"
+   ],
+   "why": [
+    "Red-team & lab velocity"
+   ],
+   "date": "2026-12-11",
+   "url": "https://www.rapid7.com/blog/post/it-2027-cybersecurity-predictions-ai-attackers-exposure",
+   "id": "772b8b4e57c3"
+  },
+  {
+   "src": "blog",
+   "sev": "high",
    "title": "Testing ubiquitous binary formats, Part 1: zlib(s)",
    "sum": "Some of the most ubiquitous attack surfaces are in complex low-level binary parsers - like compression libraries and media decoders - that are tedious to manually audit and test. Over the past few years, I have spent a lot of time manually auditing and using LLMs to audit these codebases. With both of these methods, I ",
    "topics": [
@@ -858,18 +968,153 @@
   {
    "src": "blog",
    "sev": "high",
-   "title": "VirtualBox Process Hardening on Windows 2026 Edition: What’s a Single Bit Between Friends?",
-   "sum": "Back in 2017 I did some research into Oracle VirtualBox on Windows. Specifically I focussed on their mechanism to protect their VM processes from the user on the host. The protection was to gate who could open the kernel driver, which might allow for privilege escalation due to the way it was designed. At the time I fo",
+   "title": "SantAI Fraud: How Stolen Data and AI Make Christmas Scams Harder to Spot",
+   "sum": "This post isn’t really for cybersecurity professionals. You’ve seen all of this before, and you’ll probably spend half of December explaining it to relatives anyway. It’s for everyone else, because Christmas is better spent arguing over dinner plans than arguing with the bank after a very convincing “booking verificati",
    "topics": [
-    "exploit",
-    "privilege-escalation"
+    "automation"
    ],
    "why": [
     "Red-team & lab velocity"
    ],
-   "date": "2026-11-23",
-   "url": "https://projectzero.google/2026/11/virtualbox-process-hardening.html",
-   "id": "c0694ca3e213"
+   "date": "2026-12-10",
+   "url": "https://www.rapid7.com/blog/post/ai-fraud-stolen-data-strengthening-christmas-scams",
+   "id": "61e1997671b3"
+  },
+  {
+   "src": "blog",
+   "sev": "high",
+   "title": "Put Your Security Data to Work in the AI Tools You Choose",
+   "sum": "Introducing Rapid7 MCP Gateway, bringing supported Rapid7 SIEM data into your team’s approved AI tools. Security teams face a steady stream of activity to investigate, often with limited time to determine what needs attention. A suspicious login could be harmless, or it could be the start of an account compromise. To t",
+   "topics": [
+    "mcp",
+    "model-context-protocol"
+   ],
+   "why": [
+    "AI / LLM attack & defense"
+   ],
+   "date": "2026-12-10",
+   "url": "https://www.rapid7.com/blog/post/ai-make-your-security-data-work-for-ai-tools",
+   "id": "38912a26d9bd"
+  },
+  {
+   "src": "blog",
+   "sev": "high",
+   "title": "Breaking the Document-Service Boundary: SSRF and Remote Code Execution in Zimbra (Part 3)",
+   "sum": "Overview Rapid7 reported more than 80 vulnerabilities during its assessment of Zimbra Collaboration Suite (ZCS). Today we are publishing Part 3 of our four-part blog series about the findings. Part 1 covered account compromise, email impersonation and unauthorized mailbox access. Part 2 covered calendar forgery, stored",
+   "topics": [
+    "exploit",
+    "rce",
+    "privilege-escalation",
+    "payload"
+   ],
+   "why": [
+    "Red-team & lab velocity"
+   ],
+   "date": "2026-12-10",
+   "url": "https://www.rapid7.com/blog/post/ve-zimbra-document-service-ssrf-and-rce-part-3",
+   "id": "1d832fd1278d"
+  },
+  {
+   "src": "blog",
+   "sev": "high",
+   "title": "NemesIIS (CVE-2026-142748): Critical Unauthenticated Remote Code Execution In Microsoft .NET Framework",
+   "sum": "Overview On December 8, 2026, Microsoft published a security advisory for CVE-2026-142748 , a critical code injection vulnerability affecting ASP.NET on Microsoft .NET Framework. The vulnerability, dubbed NemesIIS, has a CVSSv3.1 score of 9.8 and is classified as improper control of generation of code ( CWE-94 ). An un",
+   "topics": [
+    "c2",
+    "command-and-control",
+    "exploit",
+    "rce",
+    "payload"
+   ],
+   "why": [
+    "Red-team & lab velocity"
+   ],
+   "date": "2026-12-09",
+   "url": "https://www.rapid7.com/blog/post/etr-nemesiis-cve-2026-142748-critical-unauthenticated-remote-code-execution-in-microsoft-net-framework",
+   "id": "2ff51c4a2982"
+  },
+  {
+   "src": "blog",
+   "sev": "high",
+   "title": "Patch Tuesday - December 2026",
+   "sum": "Microsoft is publishing 1,329 own-product vulnerabilities on December 2026 Patch Tuesday, including 811 vulnerabilities in Windows. December has historically been a quieter month where Microsoft often avoided publishing large swathes of updates, but as 2026 draws to a close, that now seems like a quaint tradition from ",
+   "topics": [
+    "zero-day"
+   ],
+   "why": [
+    "Red-team & lab velocity"
+   ],
+   "date": "2026-12-08",
+   "url": "https://www.rapid7.com/blog/post/em-patch-tuesday-december-2026",
+   "id": "51ff5365b521"
+  },
+  {
+   "src": "blog",
+   "sev": "high",
+   "title": "AI, Attacker Behavior, And Cyber Risk: A Look Ahead To Our 2027 Predictions Webinar",
+   "sum": "Who is accountable when an AI agent acts on its own? How do you investigate an attack that uses legitimate accounts and shared tools? When new vulnerabilities surface faster than teams can assess them, where should you intervene first? Rapid7’s annual Security Predictions webinar returns on December 10 to take on those",
+   "topics": [
+    "ot"
+   ],
+   "why": [
+    "ICS/OT & critical infrastructure"
+   ],
+   "date": "2026-12-03",
+   "url": "https://www.rapid7.com/blog/post/ai-attacker-behavior-cyber-risk-look-ahead-2027-predictions-webinar",
+   "id": "804b257500d0"
+  },
+  {
+   "src": "blog",
+   "sev": "high",
+   "title": "Rapid7 Named a Leader in the 2026 Gartner® Magic Quadrant™ for Integrated Security Operations Center Systems",
+   "sum": "Lisa Washburn is Senior Director, Product Management at Rapid7. We’re proud to share that Rapid7 has been named a Leader in the inaugural 2026 Gartner® Magic Quadrant™ for Integrated Security Operations Center Systems . As a Leader, Gartner has recognized Rapid7’s vision and execution in a category they define as “a co",
+   "topics": [
+    "automation"
+   ],
+   "why": [
+    "Red-team & lab velocity"
+   ],
+   "date": "2026-12-02",
+   "url": "https://www.rapid7.com/blog/post/so-rapid7-named-leader-2026-gartner-magic-quadrant-integrated-security-operations-center-systems-isocs",
+   "id": "cb7029f3cc71"
+  },
+  {
+   "src": "blog",
+   "sev": "high",
+   "title": "Untrusted Email to Browser Authority: Calendar Forgery and Stored XSS in Zimbra (Part 2)",
+   "sum": "Overview Rapid7 reported more than 80 vulnerabilities during its assessment of Zimbra Collaboration Suite (ZCS). We are publishing the research as a four-part blog series because the findings have different patch and disclosure timelines. Part 1 , published in October, examined account compromise, email impersonation a",
+   "topics": [
+    "ics",
+    "exploit",
+    "rce",
+    "privilege-escalation",
+    "payload"
+   ],
+   "why": [
+    "ICS/OT & critical infrastructure",
+    "Red-team & lab velocity"
+   ],
+   "date": "2026-12-02",
+   "url": "https://www.rapid7.com/blog/post/ve-calendar-forgery-and-stored-xss-in-zimbra-part-2",
+   "id": "e28f88ae965f"
+  },
+  {
+   "src": "blog",
+   "sev": "high",
+   "title": "CVE-2026-125958: N-able N-central Privilege Escalation via Unsigned Upgrade Packages",
+   "sum": "Overview Earlier this year Rapid7 Intelligence conducted research into N-able N-central and developed an unauthenticated RCE exploitation chain that was disclosed to N-able in late August. The exploit chain consisted of three vulnerabilities that allowed a remote unauthenticated attacker to execute arbitrary code with ",
+   "topics": [
+    "exploit",
+    "rce",
+    "privilege-escalation",
+    "payload"
+   ],
+   "why": [
+    "Red-team & lab velocity"
+   ],
+   "date": "2026-11-30",
+   "url": "https://www.rapid7.com/blog/post/ve-cve-2026-125958-n-able-n-central-privilege-escalation-via-unsigned-upgrade-packages",
+   "id": "83cfeaaef1f2"
   }
  ]
 }
