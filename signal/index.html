@@ -88,7 +88,7 @@
 <div class="wrap">
   <header>
     <h1><span class="p">&gt;</span> signal brief</h1>
-    <p class="sub">ICS/OT &middot; AI security &middot; red teaming. Noise filtered to three questions; it learns from your votes.</p>
+    <p class="sub">Frontier AI releases &middot; AI red teaming &middot; agent harnesses. Noise filtered to three questions; it learns from your votes.</p>
     <p class="meta" id="meta">loading…</p>
   </header>
 
@@ -106,7 +106,7 @@
   <div id="list"></div>
 
   <footer>
-    Signal Brief &middot; rebuilt daily from CISA KEV + ICS advisories, arXiv cs.CR, AI red-team &amp; research feeds.<br>
+    Signal Brief &middot; rebuilt daily from frontier-lab blogs, GitHub release/new-repo feeds, HuggingFace papers &amp; trending models, arXiv cs.CR, and AI red-team blogs.<br>
     Votes stay in this browser only. <span id="gen"></span>
   </footer>
 </div>
@@ -125,8 +125,9 @@ const HYPE_MUTE = ["game changer","changes everything","mind-blowing","🚀 the 
 // ===========================================================================
 
 const KEY = "signalbrief.v1";
-const SRC_LABEL = { kev:"KEV", cisa:"ICS-CERT", arxiv:"arXiv", airt:"AI Red Team", blog:"Research" };
+const SRC_LABEL = { lab:"Lab", release:"Release", airt:"AI Red Team", paper:"Paper" };
 const SEV = { crit:3, high:2, med:1 };
+const SEV_LABEL = { crit:"major", high:"notable", med:"fyi" };
 const WCLAMP = 4, WSTEP = 0.5;
 
 let DATA = { items:[], meta:{questions:[]}, generated:"" };
@@ -181,7 +182,7 @@ function itemCard(it){
     </div>
     <div class="body">
       <div class="row1">
-        <span class="badge ${esc(it.sev)}">${esc(it.sev)}</span>
+        <span class="badge ${esc(it.sev)}">${esc(SEV_LABEL[it.sev]||it.sev)}</span>
         <span class="src">${esc(SRC_LABEL[it.src]||it.src)}</span>
         <span class="date">${esc(it.date)}</span>
       </div>
@@ -206,8 +207,8 @@ function renderLearned(){
 
 function renderTabs(){
   const counts = {}; for(const it of DATA.items) counts[it.src]=(counts[it.src]||0)+1;
-  const order = ["brief","kev","cisa","arxiv","airt","blog","xfilter"];
-  const lbl = { brief:"Brief", kev:"KEV", cisa:"ICS-CERT", arxiv:"arXiv", airt:"AI Red Team", blog:"Research", xfilter:"🔍 X Filter" };
+  const order = ["brief","lab","release","airt","paper","xfilter"];
+  const lbl = { brief:"Brief", lab:"Lab", release:"Release", airt:"AI Red Team", paper:"Paper", xfilter:"🔍 X Filter" };
   document.getElementById("tabs").innerHTML = order.map(k=>{
     const n = k==="brief" ? DATA.items.length : (counts[k]!==undefined ? counts[k] : "");
     const nn = (k!=="xfilter" && n!=="") ? ` <span class="n">${n}</span>` : "";
