@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-19T17:12:46+00:00",
+ "generated": "2026-12-20T11:16:54+00:00",
  "meta": {
   "questions": [
    {
@@ -162,7 +162,7 @@
    "why": [
     "ICS/OT & critical infrastructure"
    ],
-   "date": "2026-12-19",
+   "date": "2026-12-20",
    "url": "https://www.cisa.gov/news-events/ics-advisories/icsa-26-351-09",
    "id": "552f19e899f9"
   },
@@ -179,7 +179,7 @@
    "why": [
     "ICS/OT & critical infrastructure"
    ],
-   "date": "2026-12-19",
+   "date": "2026-12-20",
    "url": "https://www.cisa.gov/news-events/ics-advisories/icsa-26-351-08",
    "id": "7ce6c602ad8e"
   },
@@ -196,7 +196,7 @@
    "why": [
     "ICS/OT & critical infrastructure"
    ],
-   "date": "2026-12-19",
+   "date": "2026-12-20",
    "url": "https://www.cisa.gov/news-events/ics-advisories/icsa-26-351-07",
    "id": "f37b7d1fdd8b"
   },
@@ -213,7 +213,7 @@
    "why": [
     "ICS/OT & critical infrastructure"
    ],
-   "date": "2026-12-19",
+   "date": "2026-12-20",
    "url": "https://www.cisa.gov/news-events/ics-advisories/icsa-26-351-06",
    "id": "c4302720d183"
   },
@@ -232,7 +232,7 @@
     "ICS/OT & critical infrastructure",
     "Red-team & lab velocity"
    ],
-   "date": "2026-12-19",
+   "date": "2026-12-20",
    "url": "https://www.cisa.gov/news-events/ics-advisories/icsa-26-351-05",
    "id": "55dc50e16c51"
   },
@@ -250,7 +250,7 @@
    "why": [
     "ICS/OT & critical infrastructure"
    ],
-   "date": "2026-12-19",
+   "date": "2026-12-20",
    "url": "https://www.cisa.gov/news-events/ics-advisories/icsa-26-351-04",
    "id": "a3a1430acb68"
   },
@@ -269,7 +269,7 @@
     "ICS/OT & critical infrastructure",
     "Red-team & lab velocity"
    ],
-   "date": "2026-12-19",
+   "date": "2026-12-20",
    "url": "https://www.cisa.gov/news-events/ics-advisories/icsa-26-351-03",
    "id": "1f45500fd6a4"
   },
@@ -287,7 +287,7 @@
    "why": [
     "ICS/OT & critical infrastructure"
    ],
-   "date": "2026-12-19",
+   "date": "2026-12-20",
    "url": "https://www.cisa.gov/news-events/ics-advisories/icsa-26-351-02",
    "id": "910fdc1bc954"
   },
@@ -304,7 +304,7 @@
    "why": [
     "ICS/OT & critical infrastructure"
    ],
-   "date": "2026-12-19",
+   "date": "2026-12-20",
    "url": "https://www.cisa.gov/news-events/ics-advisories/icsa-26-351-01",
    "id": "75a15b6247a7"
   },
@@ -321,7 +321,7 @@
    "why": [
     "ICS/OT & critical infrastructure"
    ],
-   "date": "2026-12-19",
+   "date": "2026-12-20",
    "url": "https://www.cisa.gov/news-events/ics-advisories/icsa-26-349-01",
    "id": "584226864634"
   },
@@ -338,7 +338,7 @@
    "why": [
     "ICS/OT & critical infrastructure"
    ],
-   "date": "2026-12-19",
+   "date": "2026-12-20",
    "url": "https://www.cisa.gov/news-events/ics-advisories/icsa-26-349-02",
    "id": "10e85e83c5c0"
   },
@@ -358,7 +358,7 @@
     "ICS/OT & critical infrastructure",
     "Red-team & lab velocity"
    ],
-   "date": "2026-12-19",
+   "date": "2026-12-20",
    "url": "https://www.cisa.gov/news-events/ics-advisories/icsa-26-349-03",
    "id": "7022adb3718f"
   },
@@ -378,7 +378,7 @@
     "ICS/OT & critical infrastructure",
     "Red-team & lab velocity"
    ],
-   "date": "2026-12-19",
+   "date": "2026-12-20",
    "url": "https://www.cisa.gov/news-events/ics-advisories/icsa-26-349-04",
    "id": "bccdb6d64d4b"
   },
@@ -397,7 +397,7 @@
     "ICS/OT & critical infrastructure",
     "Red-team & lab velocity"
    ],
-   "date": "2026-12-19",
+   "date": "2026-12-20",
    "url": "https://www.cisa.gov/news-events/ics-advisories/icsa-26-349-05",
    "id": "51f02f9b6e71"
   },
@@ -414,7 +414,7 @@
    "why": [
     "ICS/OT & critical infrastructure"
    ],
-   "date": "2026-12-19",
+   "date": "2026-12-20",
    "url": "https://www.cisa.gov/news-events/ics-advisories/icsa-26-349-06",
    "id": "b1ddddafe9f4"
   },
@@ -433,7 +433,7 @@
     "ICS/OT & critical infrastructure",
     "Red-team & lab velocity"
    ],
-   "date": "2026-12-19",
+   "date": "2026-12-20",
    "url": "https://www.cisa.gov/news-events/ics-advisories/icsa-26-349-07",
    "id": "436a6e968bb8"
   },
@@ -452,7 +452,7 @@
     "ICS/OT & critical infrastructure",
     "Red-team & lab velocity"
    ],
-   "date": "2026-12-19",
+   "date": "2026-12-20",
    "url": "https://www.cisa.gov/news-events/ics-advisories/icsa-26-349-08",
    "id": "4a7c65305c09"
   },
@@ -471,7 +471,7 @@
     "ICS/OT & critical infrastructure",
     "Red-team & lab velocity"
    ],
-   "date": "2026-12-19",
+   "date": "2026-12-20",
    "url": "https://www.cisa.gov/news-events/ics-advisories/icsa-26-349-09",
    "id": "b356d74ed4b3"
   },
