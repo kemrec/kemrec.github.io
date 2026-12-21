@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-20T19:09:41+00:00",
+ "generated": "2026-12-21T13:38:56+00:00",
  "meta": {
   "questions": [
    {
@@ -20,7 +20,7 @@
   ],
   "counts": {
    "lab": 15,
-   "airt": 13,
+   "airt": 12,
    "paper": 16,
    "release": 16
   }
@@ -509,217 +509,37 @@
    "id": "16a2de216bf5"
   },
   {
-   "src": "airt",
-   "sev": "crit",
-   "title": "Lenny's Podcast: Coding is solved—now what do we do?",
-   "sum": "I made my second appearance on Lenny Rachitsky's podcast this morning (recorded on the 16th of November), a follow-up to our conversation back in April . We talked about what has changed in software engineering over the past twelve months thanks to widespread adoption of coding agents. At one point Lenny asked me if I think we will contin",
+   "src": "paper",
+   "sev": "med",
+   "title": "LLM as a Privacy Agent: Investigating Interdependent Privacy Decisions",
+   "sum": "Large language models (LLMs) are increasingly being considered to be used as privacy agents, making data-sharing decisions on behalf of their owners. However, in many cases, data subjects may include other people in addition to the owner. This gives rise to interdependent privacy (IDP), a condition in which an individual's privacy is affe",
    "topics": [
     "models",
-    "claude",
-    "prompt-injection",
-    "injection",
+    "open-weight",
+    "agent",
     "agents"
    ],
    "why": [
     "Frontier release / original system",
-    "AI red teaming / attack & defense",
     "Agent harness / eval / infra"
    ],
-   "date": "2026-11-29",
-   "url": "https://simonwillison.net/2026/Nov/29/lennys-podcast/",
-   "id": "e6521c4e5d5c"
-  },
-  {
-   "src": "paper",
-   "sev": "high",
-   "title": "Negotiation-Based Attacks on Language Model Agents",
-   "sum": "LLM agents increasingly act on users' behalf, and as services deploy agents of their own, these agents interact with each other over multi-turn conversations. Whether sharing a piece of user information is appropriate depends on the task, so a user agent cannot simply refuse sensitive requests: it must decide during the conversation what ",
-   "topics": [
-    "model",
-    "models",
-    "adversarial",
-    "agent",
-    "agents",
-    "benchmark"
-   ],
-   "why": [
-    "Frontier release / original system",
-    "AI red teaming / attack & defense",
-    "Agent harness / eval / infra"
-   ],
-   "date": "2026-12-17",
-   "url": "https://arxiv.org/abs/2612.29325v1",
-   "id": "58b8a5a90fa3"
-  },
-  {
-   "src": "paper",
-   "sev": "high",
-   "title": "Suppressed, Not Removed: Clean Mentions of a Trigger Raise the Poisoning Threshold but Leave the Backdoor Hidden",
-   "sum": "About 250 poisoned documents backdoor language models regardless of corpus size, but in that finding the trigger never occurs in clean text. We vary counter-evidence: clean documents in which the trigger is followed by ordinary text. Pretraining models from 70M to 1B parameters from scratch, we reproduce a small constant threshold (about ",
-   "topics": [
-    "model",
-    "models",
-    "backdoor",
-    "evaluation"
-   ],
-   "why": [
-    "Frontier release / original system",
-    "AI red teaming / attack & defense",
-    "Agent harness / eval / infra"
-   ],
-   "date": "2026-12-17",
-   "url": "https://arxiv.org/abs/2612.29300v1",
-   "id": "6cb3c0a891bf"
-  },
-  {
-   "src": "paper",
-   "sev": "high",
-   "title": "Instruction Competition: Behavior-Guided Attention Signals for Hierarchy-Aware Prompt-Injection Detection",
-   "sum": "Large language model assistants increasingly process system instructions alongside lower-trust requests and data. When instructions conflict, wording alone is unreliable: the same request can be authorized, quoted as data, or actively redirecting the task. The final response shows which behavior won but not whether the losing instruction ",
-   "topics": [
-    "model",
-    "models",
-    "prompt-injection",
-    "injection"
-   ],
-   "why": [
-    "Frontier release / original system",
-    "AI red teaming / attack & defense"
-   ],
-   "date": "2026-12-17",
-   "url": "https://arxiv.org/abs/2612.29076v1",
-   "id": "002181ca78e8"
+   "date": "2026-12-18",
+   "url": "https://arxiv.org/abs/2612.31206v1",
+   "id": "481e889f2091"
   },
   {
    "src": "paper",
    "sev": "med",
-   "title": "CryptoBench-SC: A Benchmark for Verifiable Evaluation of Agents in Symmetric Cryptanalysis",
-   "sum": "Agents offer a new route to automating symmetric cryptanalysis, but evaluating their capabilities requires verifying final answers and checking whether analytical conclusions are supported by reliable evidence. Existing benchmarks lack systematic coverage of research-level tasks in symmetric cryptanalysis and struggle to verify whether mo",
+   "title": "Reveal Only What Is Needed: A Consent Gateway for Sharing Financial Data with AI Agents in Open Finance",
+   "sum": "AI agents such as ChatGPT, Claude and Meta's Muse now help people manage their finances. Users link their bank accounts through open banking, and the agent usually receives every transaction, even when a question needs only a small part. I present a consent gateway on the data provider's side (a bank, aggregator or fintech): a Model Conte",
    "topics": [
-    "models",
+    "model",
+    "released",
+    "chatgpt",
+    "claude",
+    "deepseek",
     "agent",
     "agents",
-    "evaluation",
-    "benchmark",
-    "benchmarks"
-   ],
-   "why": [
-    "Frontier release / original system",
-    "Agent harness / eval / infra"
-   ],
-   "date": "2026-12-17",
-   "url": "https://arxiv.org/abs/2612.29063v1",
-   "id": "589aa323ee61"
-  },
-  {
-   "src": "paper",
-   "sev": "med",
-   "title": "Bless Me, for I Have OSINT: A Multi-Source Data Set of Bilingual Cybersecurity News Articles with LLM-Extracted Named Entities",
-   "sum": "Open-Source Intelligence (OSINT) provides valuable insights for cybersecurity analysis, but the growing volume of data, redundant information, and complex domain-specific content make manual processing time-consuming and error-prone. Recent advances in Natural Language Processing (NLP) offer promising approaches to address these challenge",
-   "topics": [
-    "model",
-    "models",
-    "open-source"
-   ],
-   "why": [
-    "Frontier release / original system"
-   ],
-   "date": "2026-12-17",
-   "url": "https://arxiv.org/abs/2612.28960v1",
-   "id": "d3920dd1c9d9"
-  },
-  {
-   "src": "paper",
-   "sev": "med",
-   "title": "ZK-Bind: Stealing-Resistant Zero-Knowledge Watermarking for Large Language Models",
-   "sum": "Verifying whether plain text originated from a specific large language model (LLM) faces a conflict between public auditability and key secrecy: publishing a symmetric key lets adversaries scrub or spoof watermarks, whereas private detection forces courts to trust unverified provider claims. Recent zero-knowledge watermark detectors prove",
-   "topics": [
-    "model",
-    "models",
-    "open-weight",
-    "checkpoint",
-    "frontier"
-   ],
-   "why": [
-    "Frontier release / original system"
-   ],
-   "date": "2026-12-17",
-   "url": "https://arxiv.org/abs/2612.28856v1",
-   "id": "334e4313141f"
-  },
-  {
-   "src": "paper",
-   "sev": "high",
-   "title": "Weights Aren not Enough: Weight-Space LoRA Backdoor Detection Measures Training Distribution, Not Backdoors",
-   "sum": "Public hubs such as Hugging Face host numerous low-rank adaptation (LoRA) adapters from unverified sources, raising security concerns. Backdoored adapters behave normally until a hidden trigger appears, producing an attacker-selected output. Weight-space detectors identify such adapters without executing them. The detector we audit achiev",
-   "topics": [
-    "models",
-    "weights",
-    "backdoor",
-    "benchmark"
-   ],
-   "why": [
-    "Frontier release / original system",
-    "AI red teaming / attack & defense",
-    "Agent harness / eval / infra"
-   ],
-   "date": "2026-12-17",
-   "url": "https://arxiv.org/abs/2612.28778v1",
-   "id": "ace02f0698f1"
-  },
-  {
-   "src": "paper",
-   "sev": "high",
-   "title": "VLMVaccine: A Defense Against Jailbreak Attacks on Vision-Language Models Preserving Legitimate Functionality and Inference Efficiency",
-   "sum": "Compared with text-only large language models, vision-language models support visual perception through multimodal inputs, but this capability also expands the attack surface for jailbreak attacks. Existing jailbreak defenses for VLMs achieve defensive effectiveness at the expense of practical deployability. In this paper, we first redefi",
-   "topics": [
-    "model",
-    "models",
-    "multimodal",
-    "jailbreak",
-    "benchmark"
-   ],
-   "why": [
-    "Frontier release / original system",
-    "AI red teaming / attack & defense",
-    "Agent harness / eval / infra"
-   ],
-   "date": "2026-12-17",
-   "url": "https://arxiv.org/abs/2612.28757v1",
-   "id": "43e201d961a8"
-  },
-  {
-   "src": "paper",
-   "sev": "high",
-   "title": "MetaGrail: An Agent Guardrail via Meta-Reasoning over Meta-Knowledge",
-   "sum": "Large language models (LLMs) have evolved from passive content generators into autonomous agents capable of making tool calls, accessing diverse resources, and acting in real-world environments. Across agent harnesses, this expanded access creates risks such as sensitive data leakage, unauthorized access or actions, and data corruption. P",
-   "topics": [
-    "model",
-    "models",
-    "guardrail",
-    "agent",
-    "agents",
-    "harness"
-   ],
-   "why": [
-    "Frontier release / original system",
-    "AI red teaming / attack & defense",
-    "Agent harness / eval / infra"
-   ],
-   "date": "2026-12-17",
-   "url": "https://arxiv.org/abs/2612.28644v1",
-   "id": "ba298a02f7d4"
-  },
-  {
-   "src": "paper",
-   "sev": "med",
-   "title": "CapProof: Proof-Carrying Authorization for Stateful Tool-Using Agents",
-   "sum": "Tool-using agents combine attacker-influenced context with credentials that can send messages, modify files, and invoke commands. We study authority laundering: the failure in which documents, tool outputs, memory, delegation, or metadata are treated as persistent, transferable, or replayable permission to cause side effects. We present C",
-   "topics": [
-    "model",
-    "agent",
-    "agents",
-    "benchmark",
     "mcp",
     "model-context-protocol"
    ],
@@ -727,47 +547,42 @@
     "Frontier release / original system",
     "Agent harness / eval / infra"
    ],
-   "date": "2026-12-17",
-   "url": "https://arxiv.org/abs/2612.28569v1",
-   "id": "f15487a391b6"
+   "date": "2026-12-18",
+   "url": "https://arxiv.org/abs/2612.31188v1",
+   "id": "816cd9d1e758"
   },
   {
    "src": "paper",
-   "sev": "high",
-   "title": "Introducing SHARP: Autonomous, Host-Agnostic Behavioural Detection from Raw Endpoint Telemetry",
-   "sum": "Cyber threat intelligence is shared at different levels of abstraction, from high-level adversary trends and techniques to specific indicators of compromise, such as file names, hashes, and IP addresses. Detection often relies on such indicators, which sit at the bottom of the Pyramid of Pain and are easily evaded by changing adversary-co",
+   "sev": "med",
+   "title": "Certified Taps: Private White-Box Monitoring for Agentic Supply Chains",
+   "sum": "Frontier machine learning (ML) labs today increasingly rely on white-box monitoring mechanisms for runtime safety interventions. Such mechanisms introspect into the internals of a model, allowing for more accurate and cost-effective safety decisions. However, modern agentic systems are assembled via complex software supply chains, that co",
    "topics": [
     "model",
-    "models",
-    "introducing",
-    "red-team",
+    "frontier",
+    "framework",
     "agent",
-    "multi-agent"
+    "agentic",
+    "evaluation"
    ],
    "why": [
     "Frontier release / original system",
-    "AI red teaming / attack & defense",
     "Agent harness / eval / infra"
    ],
-   "date": "2026-12-17",
-   "url": "https://arxiv.org/abs/2612.28412v1",
-   "id": "12975b4a5616"
+   "date": "2026-12-18",
+   "url": "https://arxiv.org/abs/2612.31144v1",
+   "id": "6987a1562a54"
   },
   {
    "src": "paper",
    "sev": "high",
-   "title": "Hidden Malicious Behaviors in Intent-to-Transaction Agents",
-   "sum": "AI agents are increasingly used to translate natural-language instructions into on-chain actions, allowing model outputs to influence financially consequential state transitions. Existing work largely addresses transaction reliability and attacks delivered via prompts or external data; a complementary risk arises when the transaction-gene",
+   "title": "One Calibration, Many Requests: Amortized Black-Box Multimodal Jailbreaking via Cross-Model Refusal Coordinates",
+   "sum": "Multimodal foundation models couple visual and textual information, which can make jailbreak behavior transferable across architectures. Many universal attacks rely on surrogate-side optimization without target-specific adaptation, whereas query-based black-box methods often require fresh target queries for every request. We study whether",
    "topics": [
     "model",
     "models",
-    "open-weight",
-    "checkpoint",
-    "frontier",
-    "alignment",
-    "backdoor",
-    "agent",
-    "agents",
+    "multimodal",
+    "jailbreak",
+    "jailbreaking",
     "evaluation"
    ],
    "why": [
@@ -775,91 +590,332 @@
     "AI red teaming / attack & defense",
     "Agent harness / eval / infra"
    ],
-   "date": "2026-12-17",
-   "url": "https://arxiv.org/abs/2612.28362v1",
-   "id": "a6f9344be60f"
+   "date": "2026-12-18",
+   "url": "https://arxiv.org/abs/2612.30987v1",
+   "id": "32b0437be92c"
   },
   {
    "src": "paper",
    "sev": "high",
-   "title": "IT-RAP: Image Transformation-Robust Adversarial Perturbation for Deepfake Defense Through Reinforcement Learning",
-   "sum": "Adversarial perturbations that proactively defend against generative AI technologies, such as Deepfakes, often lose their effectiveness when subjected to common image transformations. This is because existing schemes focus on perturbations in the spatial domain (i.e., pixel) while image transformation often targets both the spatial and fr",
-   "topics": [
-    "framework",
-    "adversarial",
-    "agent"
-   ],
-   "why": [
-    "Frontier release / original system",
-    "AI red teaming / attack & defense",
-    "Agent harness / eval / infra"
-   ],
-   "date": "2026-12-17",
-   "url": "https://arxiv.org/abs/2612.28184v1",
-   "id": "7325242a84c5"
-  },
-  {
-   "src": "paper",
-   "sev": "high",
-   "title": "BehaveFL: Behavior-Aware Safety Aggregation for Federated LoRA Fine-Tuning at the Edge",
-   "sum": "Federated fine-tuning with Low-Rank Adaptation (LoRA) enables edge clients to collaboratively adapt large language models without sharing private data, but malicious clients can upload poisoned adapters that weaken global safety alignment. Existing defenses either inspect updates in parameter space, where poisoned and benign updates may o",
+   "title": "Which Function First? Evaluating Code LLMs for Pre-Confirmation Security Review Prioritisation",
+   "sum": "Code LLMs can identify potential source-code vulnerabilities, but this does not answer a practical security-review question: which unconfirmed function should be inspected first? Unlike vulnerability recognition, review urgency also depends on attacker reachability, access constraints, and potential consequences. We investigate whether in",
    "topics": [
     "model",
-    "models",
-    "fine-tuning",
+    "claude",
     "alignment"
    ],
    "why": [
     "Frontier release / original system",
     "AI red teaming / attack & defense"
    ],
-   "date": "2026-12-17",
-   "url": "https://arxiv.org/abs/2612.28163v1",
-   "id": "a2575ed789a8"
+   "date": "2026-12-18",
+   "url": "https://arxiv.org/abs/2612.30962v1",
+   "id": "a01e9d0d951a"
   },
   {
    "src": "paper",
    "sev": "med",
-   "title": "LLM-Based Automated Penetration Testing",
-   "sum": "Large Language Model (LLM)-based Automated Penetration Testing (AutoPT) is growing rapidly, but its progress cannot be assessed: frameworks are architecturally heterogeneous and evaluated on incompatible testbeds, so their end-to-end capability claims are not comparable. This paper presents the systematization of knowledge of the AutoPT f",
+   "title": "EditForensics: Detection and Extraction of Edits in LLMs",
+   "sum": "As Large Language Models (LLMs) are increasingly trusted by users and companies, and employed in automated pipelines, undisclosed modifications to their parameters can have serious consequences. In particular, recent model editing techniques enable low-cost, targeted modifications to an LLM's behavior, making them an attractive mechanism ",
    "topics": [
     "model",
+    "models",
+    "weights",
     "framework",
-    "agent",
-    "agents",
-    "evaluation",
     "benchmark"
    ],
    "why": [
     "Frontier release / original system",
     "Agent harness / eval / infra"
    ],
-   "date": "2026-12-17",
-   "url": "https://arxiv.org/abs/2612.28153v1",
-   "id": "6744b63a1f9a"
+   "date": "2026-12-18",
+   "url": "https://arxiv.org/abs/2612.30760v1",
+   "id": "2ba48bf3173d"
+  },
+  {
+   "src": "paper",
+   "sev": "high",
+   "title": "Recovering Unlearned Information in LLMs via Inter-Layer Guidance Decoding",
+   "sum": "LLM unlearning aims to remove sensitive or copyrighted knowledge introduced during pretraining without full retraining. However, prior work shows that limited post-unlearning updates may recover supposedly forgotten content. We investigate the mechanism behind this reversibility by tracing target-related signals across layers during gener",
+   "topics": [
+    "injection",
+    "benchmarks",
+    "tracing"
+   ],
+   "why": [
+    "AI red teaming / attack & defense",
+    "Agent harness / eval / infra"
+   ],
+   "date": "2026-12-18",
+   "url": "https://arxiv.org/abs/2612.30611v1",
+   "id": "30f2be986f8b"
   },
   {
    "src": "paper",
    "sev": "med",
-   "title": "When Is Context Reuse Worthwhile in Collaborative LLM Workflows?",
-   "sum": "Collaborative large language model (LLM) workflows often involve multiple roles processing the same document. Reordering prompts to expose shared prefixes can reduce redundant computation. However, it may also change intermediate responses and affect downstream decisions. This raises a challenge in balancing efficiency and answer quality ",
+   "title": "Information-Enhanced Stackelberg Security Games: A Quantitative Information Flow Approach",
+   "sum": "We introduce information-enhanced Stackelberg security games, a framework for choosing security controls using observations about an attacker's state. The defender commits to a sensor and a conditional plan for purchasing controls, while the attacker selects its continuation after observing the deployed protection. We model sensors as cha",
    "topics": [
     "model",
+    "framework",
+    "agents"
+   ],
+   "why": [
+    "Frontier release / original system",
+    "Agent harness / eval / infra"
+   ],
+   "date": "2026-12-18",
+   "url": "https://arxiv.org/abs/2612.30606v1",
+   "id": "a5c53e10b690"
+  },
+  {
+   "src": "paper",
+   "sev": "med",
+   "title": "Dormant Agent: Stealthy Cross-Agent Attacks in VLM-Based Multi-Agent Systems via Emotion Steering",
+   "sum": "Vision-language-model (VLM)-based multi-agent systems let a user interact with a client-side interface, behind which specialized agents coordinate through inter-agent communication. We show that this convenience comes at a price: an attacker who knows of, or plants, an unmodified downstream agent in the system (without malicious fine-tuni",
+   "topics": [
+    "model",
+    "multimodal",
+    "fine-tuning",
+    "agent",
+    "agents",
+    "multi-agent"
+   ],
+   "why": [
+    "Frontier release / original system",
+    "Agent harness / eval / infra"
+   ],
+   "date": "2026-12-18",
+   "url": "https://arxiv.org/abs/2612.30602v1",
+   "id": "bd07c0e2bb1b"
+  },
+  {
+   "src": "paper",
+   "sev": "med",
+   "title": "SynForge: Agentic AI-assisted Secured High-Level Synthesis for Integrated Circuits",
+   "sum": "AI-driven chip design is reshaping electronic design automation (EDA). As Moores Law slows and 3D stacking and chiplet architectures gain traction, AI-enabled toolchains are expected to automate more of the design flow, leaving manual input to specialized tasks. Recent advances in large language models (LLMs) have accelerated hardware-des",
+   "topics": [
+    "models",
+    "open-source",
+    "framework",
+    "agent",
+    "agents",
+    "agentic",
+    "multi-agent",
     "workflow"
    ],
    "why": [
     "Frontier release / original system",
     "Agent harness / eval / infra"
    ],
-   "date": "2026-12-17",
-   "url": "https://arxiv.org/abs/2612.28039v1",
-   "id": "1612d1a21db4"
+   "date": "2026-12-18",
+   "url": "https://arxiv.org/abs/2612.30548v1",
+   "id": "798afb7d3238"
+  },
+  {
+   "src": "paper",
+   "sev": "med",
+   "title": "Patch-Bench: Evaluating Data and Privilege Minimization in Skill-Using Agents",
+   "sum": "Agent skills encode vital domain knowledge and procedures to help agents generalize to unfamiliar tasks. As agents execute skills in real environments, these agents may access sensitive data or invoke system privileges that are unnecessary for the given task. Existing coding-agent benchmarks primarily evaluate whether an agent completes a",
+   "topics": [
+    "agent",
+    "agents",
+    "benchmark",
+    "benchmarks",
+    "workflow"
+   ],
+   "why": [
+    "Agent harness / eval / infra"
+   ],
+   "date": "2026-12-18",
+   "url": "https://arxiv.org/abs/2612.30302v1",
+   "id": "bb2b4bce49bf"
+  },
+  {
+   "src": "paper",
+   "sev": "med",
+   "title": "Written Under Policy, Executed Later: Tool-Written Files and What It Takes to Stop Them",
+   "sum": "A coding agent's tool server is often confined to a project directory, yet the developer later runs what it wrote there: a build script, a generated module, a Git hook. Each step is permitted, so confinement sees no violation. We call this the write-then-execute join. Defenses exist, but we found none measured on a workload with legitimat",
+   "topics": [
+    "release",
+    "released",
+    "agent",
+    "evaluation"
+   ],
+   "why": [
+    "Frontier release / original system",
+    "Agent harness / eval / infra"
+   ],
+   "date": "2026-12-18",
+   "url": "https://arxiv.org/abs/2612.30297v1",
+   "id": "90cee0cccdc3"
+  },
+  {
+   "src": "paper",
+   "sev": "med",
+   "title": "AutoHoney: Automating, Deploying, and Evaluating Scheming Honeypots Across Production Codebases",
+   "sum": "LLMs are developing increasing capabilities in situational awareness, stealth and autonomy, approaching levels where they may be capable of scheming against their designers by covertly acting on misaligned goals (such as sabotaging oversight mechanisms while performing a refactoring task). We evaluate model propensity for scheming using h",
+   "topics": [
+    "model",
+    "models",
+    "open-weight",
+    "evaluation",
+    "autonomy"
+   ],
+   "why": [
+    "Frontier release / original system",
+    "Agent harness / eval / infra"
+   ],
+   "date": "2026-12-18",
+   "url": "https://arxiv.org/abs/2612.30191v1",
+   "id": "18fecdda67e8"
+  },
+  {
+   "src": "paper",
+   "sev": "high",
+   "title": "Who Holds the Wallet? A Multivocal Review of Authorization and Recovery Disclosures in Transactional AI Agents",
+   "sum": "Context: AI agents now prepare purchases, initiate payments, issue refunds and change travel bookings. Because they hold delegated financial authority, how their actions are authorized and how failures are handled are central software-engineering questions. Objective: To identify what public sources disclose about the authorization bounda",
+   "topics": [
+    "release",
+    "adversarial",
+    "agents",
+    "workflow"
+   ],
+   "why": [
+    "Frontier release / original system",
+    "AI red teaming / attack & defense",
+    "Agent harness / eval / infra"
+   ],
+   "date": "2026-12-18",
+   "url": "https://arxiv.org/abs/2612.30153v1",
+   "id": "26605e70362b"
+  },
+  {
+   "src": "paper",
+   "sev": "med",
+   "title": "Depth Is a Privacy Surface: Auditing, Unlearning, and Controlling Privacy in Looped Language Models",
+   "sum": "Looped language models scale test-time compute by iterating a weight-tied core across recurrent steps, with optional early exit on easy tokens. Because every step decodes through the shared output head, early exit can serve intermediate steps directly to users, yet existing privacy tools inspect only the final step. We argue that recurren",
+   "topics": [
+    "model",
+    "models",
+    "framework",
+    "fine-tuning"
+   ],
+   "why": [
+    "Frontier release / original system"
+   ],
+   "date": "2026-12-18",
+   "url": "https://arxiv.org/abs/2612.30129v1",
+   "id": "7b41d3606c1f"
+  },
+  {
+   "src": "paper",
+   "sev": "med",
+   "title": "Unlearning Mimicry Attack: On the Limits of Black-Box Unlearning Verification",
+   "sum": "Machine unlearning promises to make a deployed model forget a user's records, but the procedure runs inside the provider's infrastructure, so the party requesting deletion can check only what the prediction API returns. The auditing methods proposed for unlearning read that behavior on the assumption that the provider ran the procedure it",
+   "topics": [
+    "model",
+    "models",
+    "evaluation"
+   ],
+   "why": [
+    "Frontier release / original system",
+    "Agent harness / eval / infra"
+   ],
+   "date": "2026-12-18",
+   "url": "https://arxiv.org/abs/2612.30059v1",
+   "id": "4fa64583384f"
+  },
+  {
+   "src": "release",
+   "sev": "high",
+   "title": "langchain-ai/langchain langchain-openrouter==0.3.1",
+   "sum": "Changes since langchain-openrouter==0.3.0 test(openrouter): replace retired audio test model ( #42579 ) release(openrouter): 0.3.1 ( #42576 ) chore(model-profiles): refresh model profile data ( #42559 ) feat: support Python 3.15 in partner packages ( #42531 ) chore(model-profiles): refresh model profile data ( #42529 ) chore(model-profile",
+   "topics": [
+    "model",
+    "models",
+    "release",
+    "sdk",
+    "claude",
+    "langgraph"
+   ],
+   "why": [
+    "Frontier release / original system",
+    "Agent harness / eval / infra"
+   ],
+   "date": "2026-12-21",
+   "url": "https://github.com/langchain-ai/langchain/releases/tag/langchain-openrouter%3D%3D0.3.1",
+   "id": "f82347d5ce55"
+  },
+  {
+   "src": "release",
+   "sev": "high",
+   "title": "langchain-ai/langchain langchain-fireworks==1.8.3",
+   "sum": "Changes since langchain-fireworks==1.8.2 release(fireworks): 1.8.3 ( #42577 ) chore(model-profiles): refresh model profile data ( #42559 ) feat: support Python 3.15 in partner packages ( #42531 ) chore(model-profiles): refresh model profile data ( #42529 )",
+   "topics": [
+    "model",
+    "release"
+   ],
+   "why": [
+    "Frontier release / original system"
+   ],
+   "date": "2026-12-21",
+   "url": "https://github.com/langchain-ai/langchain/releases/tag/langchain-fireworks%3D%3D1.8.3",
+   "id": "a34d4ac678c7"
+  },
+  {
+   "src": "release",
+   "sev": "high",
+   "title": "langchain-ai/langchain langchain-core==1.9.6",
+   "sum": "Changes since langchain-core==1.9.5 release(core): 1.9.6 ( #42572 ) perf(core): stop re-sending run inputs when a traced run ends ( #42570 ) perf(core): cache data content block types ( #42568 ) feat(core): support Python 3.15 ( #42344 ) perf(core): find merge_lists targets by index instead of scanning ( #42504 )",
+   "topics": [
+    "release"
+   ],
+   "why": [
+    "Frontier release / original system"
+   ],
+   "date": "2026-12-21",
+   "url": "https://github.com/langchain-ai/langchain/releases/tag/langchain-core%3D%3D1.9.6",
+   "id": "d75046f2a772"
+  },
+  {
+   "src": "release",
+   "sev": "high",
+   "title": "langchain-ai/langchain langchain-anthropic==1.9.2",
+   "sum": "Changes since langchain-anthropic==1.9.1 release(anthropic): 1.9.2 ( #42575 ) feat: support Python 3.15 in partner packages ( #42531 ) chore(model-profiles): refresh model profile data ( #42479 ) fix(model-profiles,openai,anthropic,fireworks): drop profiles for models removed from models.dev ( #42467 ) fix(model-profiles): preserve reason",
+   "topics": [
+    "model",
+    "models",
+    "release"
+   ],
+   "why": [
+    "Frontier release / original system"
+   ],
+   "date": "2026-12-21",
+   "url": "https://github.com/langchain-ai/langchain/releases/tag/langchain-anthropic%3D%3D1.9.2",
+   "id": "796c780787d5"
+  },
+  {
+   "src": "release",
+   "sev": "high",
+   "title": "langchain-ai/langchain langchain==1.7.1",
+   "sum": "Changes since langchain==1.7.0 release(langchain): 1.7.1 ( #42573 ) fix(langchain): apply the default trace policy to the model node ( #42569 ) fix(langchain): detect IPv6 in PIIMiddleware ( #42521 ) fix(langchain): check new and edited user messages in PIIMiddleware ( #42519 ) feat: support Python 3.15 in model-profiles standard-tests, t",
+   "topics": [
+    "model",
+    "release"
+   ],
+   "why": [
+    "Frontier release / original system"
+   ],
+   "date": "2026-12-21",
+   "url": "https://github.com/langchain-ai/langchain/releases/tag/langchain%3D%3D1.7.1",
+   "id": "5753efca040f"
   },
   {
    "src": "release",
    "sev": "high",
    "title": "nvidia/Nemotron-Labs-Cascade-3-30B-A3B",
-   "sum": "Trending model · 367 likes · text-generation",
+   "sum": "Trending model · 599 likes · text-generation",
    "topics": [
     "model"
    ],
@@ -1031,89 +1087,6 @@
    "date": "2026-12-17",
    "url": "https://huggingface.co/blog/smolswarm",
    "id": "755825b42d89"
-  },
-  {
-   "src": "release",
-   "sev": "crit",
-   "title": "mistralai/NemoChonk-Nano-95B-A7B-Preview",
-   "sum": "Trending model · 1912 likes · image-text-to-text",
-   "topics": [
-    "model"
-   ],
-   "why": [
-    "Frontier release / original system"
-   ],
-   "date": "2026-12-16",
-   "url": "https://huggingface.co/mistralai/NemoChonk-Nano-95B-A7B-Preview",
-   "id": "9d77774e94c1"
-  },
-  {
-   "src": "release",
-   "sev": "high",
-   "title": "mistralai/NemoChonk-Flash-422B-A24B-Preview",
-   "sum": "Trending model · 701 likes · image-text-to-text",
-   "topics": [
-    "model"
-   ],
-   "why": [
-    "Frontier release / original system"
-   ],
-   "date": "2026-12-16",
-   "url": "https://huggingface.co/mistralai/NemoChonk-Flash-422B-A24B-Preview",
-   "id": "96f77c081640"
-  },
-  {
-   "src": "release",
-   "sev": "high",
-   "title": "langchain-ai/langgraph langgraph==1.3.4",
-   "sum": "Changes since 1.3.3 release(langgraph): 1.3.4 ( #10208 ) release(checkpoint): 4.4.1 ( #10207 ) feat(langgraph): deprecate step_timeout on invoke() and stream() ( #10205 ) release(checkpoint): 4.4.0, checkpoint-conformance 0.0.3 ( #10136 )",
-   "topics": [
-    "release",
-    "checkpoint",
-    "langgraph"
-   ],
-   "why": [
-    "Frontier release / original system",
-    "Agent harness / eval / infra"
-   ],
-   "date": "2026-12-16",
-   "url": "https://github.com/langchain-ai/langgraph/releases/tag/1.3.4",
-   "id": "d575efc12867"
-  },
-  {
-   "src": "release",
-   "sev": "high",
-   "title": "langchain-ai/langgraph langgraph-checkpoint==4.4.1",
-   "sum": "Changes since checkpoint==4.4.0 release(checkpoint): 4.4.1 ( #10207 ) fix(checkpoint): apply allowed_json_modules to legacy lc=1 constructors ( #10206 )",
-   "topics": [
-    "release",
-    "checkpoint",
-    "langgraph"
-   ],
-   "why": [
-    "Frontier release / original system",
-    "Agent harness / eval / infra"
-   ],
-   "date": "2026-12-16",
-   "url": "https://github.com/langchain-ai/langgraph/releases/tag/checkpoint%3D%3D4.4.1",
-   "id": "f2b9ae75ef07"
-  },
-  {
-   "src": "release",
-   "sev": "high",
-   "title": "langchain-ai/langchain langchain==1.7.0",
-   "sum": "Changes since langchain==1.6.0 release(langchain): 1.7.0 ( #42480 ) perf(langchain): skip scrubbing omitted middleware inputs ( #42462 ) feat(langchain): deprecate the agent's v3 event streaming hooks ( #42405 ) fix(langchain): redact PIIMiddleware output before it streams or persists ( #41580 )",
-   "topics": [
-    "release",
-    "agent"
-   ],
-   "why": [
-    "Frontier release / original system",
-    "Agent harness / eval / infra"
-   ],
-   "date": "2026-12-15",
-   "url": "https://github.com/langchain-ai/langchain/releases/tag/langchain%3D%3D1.7.0",
-   "id": "bce3704b7dd2"
   }
  ]
 }
