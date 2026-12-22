@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-21T13:38:56+00:00",
+ "generated": "2026-12-22T13:02:16+00:00",
  "meta": {
   "questions": [
    {
@@ -19,8 +19,8 @@
    }
   ],
   "counts": {
-   "lab": 15,
-   "airt": 12,
+   "lab": 13,
+   "airt": 14,
    "paper": 16,
    "release": 16
   }
@@ -239,36 +239,51 @@
    "id": "0e723eeb87ae"
   },
   {
-   "src": "lab",
-   "sev": "high",
-   "title": "Netomi unlocks the agentic web for the enterprise",
-   "sum": "Netomi’s Agentic Digital Experience Studio uses OpenAI’s frontier intelligence to shape a brand’s digital world as each customer explores it.",
+   "src": "airt",
+   "sev": "crit",
+   "title": "Escaping the Lean web editor's sandbox",
+   "sum": "We found a sandbox escape bug in Lean’s web editor that allows one user’s session to read messages created in another user’s session, breaking the editor’s intended isolation. The issue was caused by a missing flag in the editor’s sandbox configuration, which affected the interprocess communication (IPC) message queue. Lean fixed the bug ",
    "topics": [
-    "frontier",
-    "agentic"
+    "launch",
+    "gpt",
+    "workflow",
+    "sandbox"
    ],
    "why": [
     "Frontier release / original system",
     "Agent harness / eval / infra"
    ],
-   "date": "2026-11-30",
-   "url": "https://openai.com/business/customer-stories/netomi-2026",
-   "id": "7045ecffb9ba"
+   "date": "2026-12-22",
+   "url": "https://blog.trailofbits.com/2026/12/22/escaping-the-lean-web-editors-sandbox/",
+   "id": "cc70578f5589"
   },
   {
-   "src": "lab",
-   "sev": "high",
-   "title": "People must remain in control of the future",
-   "sum": "OpenAI proposes a starting point for shared AI safety standards to help ensure people remain in control as AI becomes more capable.",
+   "src": "airt",
+   "sev": "crit",
+   "title": "Claude 5.6 Sonnet and Opus, provided Anthropic will let them work for you",
+   "sum": "Anthropic released two new models today , presumably their last releases before Christmas. Claude Sonnet 5.6 and Claude Opus 5.6 are priced the same as their predecessors but appear to be major upgrades in terms of capabilities. They're accompanied by a 2x usage limit and a free reset for Anthropic subscribers to use during the holiday pe",
    "topics": [
-    "ai-safety"
+    "model",
+    "models",
+    "release",
+    "released",
+    "launch",
+    "open-source",
+    "frontier",
+    "gpt",
+    "chatgpt",
+    "claude",
+    "gemini",
+    "deepseek",
+    "benchmarks"
    ],
    "why": [
-    "AI red teaming / attack & defense"
+    "Frontier release / original system",
+    "Agent harness / eval / infra"
    ],
-   "date": "2026-11-30",
-   "url": "https://openai.com/index/people-must-remain-in-control-of-the-future",
-   "id": "be6d1cdadef1"
+   "date": "2026-12-21",
+   "url": "https://simonwillison.net/2026/Dec/21/claude-5-6/",
+   "id": "dc330c81ee40"
   },
   {
    "src": "airt",
@@ -511,172 +526,30 @@
   {
    "src": "paper",
    "sev": "med",
-   "title": "LLM as a Privacy Agent: Investigating Interdependent Privacy Decisions",
-   "sum": "Large language models (LLMs) are increasingly being considered to be used as privacy agents, making data-sharing decisions on behalf of their owners. However, in many cases, data subjects may include other people in addition to the owner. This gives rise to interdependent privacy (IDP), a condition in which an individual's privacy is affe",
-   "topics": [
-    "models",
-    "open-weight",
-    "agent",
-    "agents"
-   ],
-   "why": [
-    "Frontier release / original system",
-    "Agent harness / eval / infra"
-   ],
-   "date": "2026-12-18",
-   "url": "https://arxiv.org/abs/2612.31206v1",
-   "id": "481e889f2091"
-  },
-  {
-   "src": "paper",
-   "sev": "med",
-   "title": "Reveal Only What Is Needed: A Consent Gateway for Sharing Financial Data with AI Agents in Open Finance",
-   "sum": "AI agents such as ChatGPT, Claude and Meta's Muse now help people manage their finances. Users link their bank accounts through open banking, and the agent usually receives every transaction, even when a question needs only a small part. I present a consent gateway on the data provider's side (a bank, aggregator or fintech): a Model Conte",
+   "title": "Signals and Limits of Black-Box Text Watermark Detection",
+   "sum": "Providers of large language models increasingly use text watermarks to help verify the origin of generated content. Access to detectors for proprietary models remains limited, so independent auditors need reliable tests based on model responses alone. One established black-box test, SRI, asks a model to choose a fruit in sentences such as",
    "topics": [
     "model",
-    "released",
-    "chatgpt",
+    "models",
+    "launch",
     "claude",
-    "deepseek",
-    "agent",
-    "agents",
-    "mcp",
-    "model-context-protocol"
+    "gemini"
    ],
    "why": [
-    "Frontier release / original system",
-    "Agent harness / eval / infra"
+    "Frontier release / original system"
    ],
-   "date": "2026-12-18",
-   "url": "https://arxiv.org/abs/2612.31188v1",
-   "id": "816cd9d1e758"
+   "date": "2026-12-21",
+   "url": "https://arxiv.org/abs/2612.35509v1",
+   "id": "88d1ace1c3a9"
   },
   {
    "src": "paper",
    "sev": "med",
-   "title": "Certified Taps: Private White-Box Monitoring for Agentic Supply Chains",
-   "sum": "Frontier machine learning (ML) labs today increasingly rely on white-box monitoring mechanisms for runtime safety interventions. Such mechanisms introspect into the internals of a model, allowing for more accurate and cost-effective safety decisions. However, modern agentic systems are assembled via complex software supply chains, that co",
-   "topics": [
-    "model",
-    "frontier",
-    "framework",
-    "agent",
-    "agentic",
-    "evaluation"
-   ],
-   "why": [
-    "Frontier release / original system",
-    "Agent harness / eval / infra"
-   ],
-   "date": "2026-12-18",
-   "url": "https://arxiv.org/abs/2612.31144v1",
-   "id": "6987a1562a54"
-  },
-  {
-   "src": "paper",
-   "sev": "high",
-   "title": "One Calibration, Many Requests: Amortized Black-Box Multimodal Jailbreaking via Cross-Model Refusal Coordinates",
-   "sum": "Multimodal foundation models couple visual and textual information, which can make jailbreak behavior transferable across architectures. Many universal attacks rely on surrogate-side optimization without target-specific adaptation, whereas query-based black-box methods often require fresh target queries for every request. We study whether",
+   "title": "When Agent Records Cannot Identify an Origin: Observational Equivalence, Evidence Dependency and Evaluative Reporting in Multi-Agent Incident Forensics",
+   "sum": "Autonomous multi-agent systems built on large language models delegate tasks, spawn subordinate agents, exchange intermediate claims and propagate compromised states. After an incident, the surviving records may be incomplete, mutually dependent, false, or cryptographically intact without preserving the causal origin of the event. We ask ",
    "topics": [
     "model",
     "models",
-    "multimodal",
-    "jailbreak",
-    "jailbreaking",
-    "evaluation"
-   ],
-   "why": [
-    "Frontier release / original system",
-    "AI red teaming / attack & defense",
-    "Agent harness / eval / infra"
-   ],
-   "date": "2026-12-18",
-   "url": "https://arxiv.org/abs/2612.30987v1",
-   "id": "32b0437be92c"
-  },
-  {
-   "src": "paper",
-   "sev": "high",
-   "title": "Which Function First? Evaluating Code LLMs for Pre-Confirmation Security Review Prioritisation",
-   "sum": "Code LLMs can identify potential source-code vulnerabilities, but this does not answer a practical security-review question: which unconfirmed function should be inspected first? Unlike vulnerability recognition, review urgency also depends on attacker reachability, access constraints, and potential consequences. We investigate whether in",
-   "topics": [
-    "model",
-    "claude",
-    "alignment"
-   ],
-   "why": [
-    "Frontier release / original system",
-    "AI red teaming / attack & defense"
-   ],
-   "date": "2026-12-18",
-   "url": "https://arxiv.org/abs/2612.30962v1",
-   "id": "a01e9d0d951a"
-  },
-  {
-   "src": "paper",
-   "sev": "med",
-   "title": "EditForensics: Detection and Extraction of Edits in LLMs",
-   "sum": "As Large Language Models (LLMs) are increasingly trusted by users and companies, and employed in automated pipelines, undisclosed modifications to their parameters can have serious consequences. In particular, recent model editing techniques enable low-cost, targeted modifications to an LLM's behavior, making them an attractive mechanism ",
-   "topics": [
-    "model",
-    "models",
-    "weights",
-    "framework",
-    "benchmark"
-   ],
-   "why": [
-    "Frontier release / original system",
-    "Agent harness / eval / infra"
-   ],
-   "date": "2026-12-18",
-   "url": "https://arxiv.org/abs/2612.30760v1",
-   "id": "2ba48bf3173d"
-  },
-  {
-   "src": "paper",
-   "sev": "high",
-   "title": "Recovering Unlearned Information in LLMs via Inter-Layer Guidance Decoding",
-   "sum": "LLM unlearning aims to remove sensitive or copyrighted knowledge introduced during pretraining without full retraining. However, prior work shows that limited post-unlearning updates may recover supposedly forgotten content. We investigate the mechanism behind this reversibility by tracing target-related signals across layers during gener",
-   "topics": [
-    "injection",
-    "benchmarks",
-    "tracing"
-   ],
-   "why": [
-    "AI red teaming / attack & defense",
-    "Agent harness / eval / infra"
-   ],
-   "date": "2026-12-18",
-   "url": "https://arxiv.org/abs/2612.30611v1",
-   "id": "30f2be986f8b"
-  },
-  {
-   "src": "paper",
-   "sev": "med",
-   "title": "Information-Enhanced Stackelberg Security Games: A Quantitative Information Flow Approach",
-   "sum": "We introduce information-enhanced Stackelberg security games, a framework for choosing security controls using observations about an attacker's state. The defender commits to a sensor and a conditional plan for purchasing controls, while the attacker selects its continuation after observing the deployed protection. We model sensors as cha",
-   "topics": [
-    "model",
-    "framework",
-    "agents"
-   ],
-   "why": [
-    "Frontier release / original system",
-    "Agent harness / eval / infra"
-   ],
-   "date": "2026-12-18",
-   "url": "https://arxiv.org/abs/2612.30606v1",
-   "id": "a5c53e10b690"
-  },
-  {
-   "src": "paper",
-   "sev": "med",
-   "title": "Dormant Agent: Stealthy Cross-Agent Attacks in VLM-Based Multi-Agent Systems via Emotion Steering",
-   "sum": "Vision-language-model (VLM)-based multi-agent systems let a user interact with a client-side interface, behind which specialized agents coordinate through inter-agent communication. We show that this convenience comes at a price: an attacker who knows of, or plants, an unmodified downstream agent in the system (without malicious fine-tuni",
-   "topics": [
-    "model",
-    "multimodal",
-    "fine-tuning",
     "agent",
     "agents",
     "multi-agent"
@@ -685,60 +558,37 @@
     "Frontier release / original system",
     "Agent harness / eval / infra"
    ],
-   "date": "2026-12-18",
-   "url": "https://arxiv.org/abs/2612.30602v1",
-   "id": "bd07c0e2bb1b"
+   "date": "2026-12-21",
+   "url": "https://arxiv.org/abs/2612.35142v1",
+   "id": "def7f918d6d1"
   },
   {
    "src": "paper",
    "sev": "med",
-   "title": "SynForge: Agentic AI-assisted Secured High-Level Synthesis for Integrated Circuits",
-   "sum": "AI-driven chip design is reshaping electronic design automation (EDA). As Moores Law slows and 3D stacking and chiplet architectures gain traction, AI-enabled toolchains are expected to automate more of the design flow, leaving manual input to specialized tasks. Recent advances in large language models (LLMs) have accelerated hardware-des",
+   "title": "MotionLeak: Assessing Motion-Based Privacy Leakage in the Age of Multimodal Large Language Models",
+   "sum": "In daily life, humans inevitably leak physical motion cues, such as hand movements while writing, finger shifts while typing, and lip articulation while speaking. Although specialized attack models have long proved these unavoidable side channels exploitable, they now enter a new paradigm driven by general-purpose multimodal large languag",
    "topics": [
     "models",
-    "open-source",
+    "multimodal",
     "framework",
-    "agent",
-    "agents",
-    "agentic",
-    "multi-agent",
-    "workflow"
+    "gpt",
+    "qwen"
    ],
    "why": [
-    "Frontier release / original system",
-    "Agent harness / eval / infra"
+    "Frontier release / original system"
    ],
-   "date": "2026-12-18",
-   "url": "https://arxiv.org/abs/2612.30548v1",
-   "id": "798afb7d3238"
+   "date": "2026-12-21",
+   "url": "https://arxiv.org/abs/2612.35017v1",
+   "id": "43013c20d9ab"
   },
   {
    "src": "paper",
    "sev": "med",
-   "title": "Patch-Bench: Evaluating Data and Privilege Minimization in Skill-Using Agents",
-   "sum": "Agent skills encode vital domain knowledge and procedures to help agents generalize to unfamiliar tasks. As agents execute skills in real environments, these agents may access sensitive data or invoke system privileges that are unnecessary for the given task. Existing coding-agent benchmarks primarily evaluate whether an agent completes a",
+   "title": "CA3: Progressive APT Investigation Using a Forensic Memory Graph",
+   "sum": "Advanced persistent threats (APTs) pose increasing risks to information infrastructure. APT investigation systems typically follow an attack-detection-to-reconstruction pipeline. However, most of them remain sensitive to detection errors, struggle to connect temporally scattered evidence, and offer limited control over investigation under",
    "topics": [
-    "agent",
-    "agents",
-    "benchmark",
-    "benchmarks",
-    "workflow"
-   ],
-   "why": [
-    "Agent harness / eval / infra"
-   ],
-   "date": "2026-12-18",
-   "url": "https://arxiv.org/abs/2612.30302v1",
-   "id": "bb2b4bce49bf"
-  },
-  {
-   "src": "paper",
-   "sev": "med",
-   "title": "Written Under Policy, Executed Later: Tool-Written Files and What It Takes to Stop Them",
-   "sum": "A coding agent's tool server is often confined to a project directory, yet the developer later runs what it wrote there: a build script, a generated module, a Git hook. Each step is permitted, so confinement sees no violation. We call this the write-then-execute join. Defenses exist, but we found none measured on a workload with legitimat",
-   "topics": [
-    "release",
-    "released",
+    "checkpoint",
+    "framework",
     "agent",
     "evaluation"
    ],
@@ -746,73 +596,160 @@
     "Frontier release / original system",
     "Agent harness / eval / infra"
    ],
-   "date": "2026-12-18",
-   "url": "https://arxiv.org/abs/2612.30297v1",
-   "id": "90cee0cccdc3"
-  },
-  {
-   "src": "paper",
-   "sev": "med",
-   "title": "AutoHoney: Automating, Deploying, and Evaluating Scheming Honeypots Across Production Codebases",
-   "sum": "LLMs are developing increasing capabilities in situational awareness, stealth and autonomy, approaching levels where they may be capable of scheming against their designers by covertly acting on misaligned goals (such as sabotaging oversight mechanisms while performing a refactoring task). We evaluate model propensity for scheming using h",
-   "topics": [
-    "model",
-    "models",
-    "open-weight",
-    "evaluation",
-    "autonomy"
-   ],
-   "why": [
-    "Frontier release / original system",
-    "Agent harness / eval / infra"
-   ],
-   "date": "2026-12-18",
-   "url": "https://arxiv.org/abs/2612.30191v1",
-   "id": "18fecdda67e8"
+   "date": "2026-12-21",
+   "url": "https://arxiv.org/abs/2612.34696v1",
+   "id": "e989eb7da5be"
   },
   {
    "src": "paper",
    "sev": "high",
-   "title": "Who Holds the Wallet? A Multivocal Review of Authorization and Recovery Disclosures in Transactional AI Agents",
-   "sum": "Context: AI agents now prepare purchases, initiate payments, issue refunds and change travel bookings. Because they hold delegated financial authority, how their actions are authorized and how failures are handled are central software-engineering questions. Objective: To identify what public sources disclose about the authorization bounda",
+   "title": "Provenance-Grounded Runtime Enforcement for Agentic SOC Assistants under Prompt Injection",
+   "sum": "In this paper, we study how to stop a large language model assistant in a security operations centre (SOC) from executing response actions that an attacker has planted in the data it reads. Such assistants triage alerts and act through response tools, for example by isolating a host. Part of their input, such as log messages and threat-in",
    "topics": [
-    "release",
-    "adversarial",
-    "agents",
-    "workflow"
+    "model",
+    "models",
+    "prompt-injection",
+    "injection",
+    "agentic"
    ],
    "why": [
     "Frontier release / original system",
     "AI red teaming / attack & defense",
     "Agent harness / eval / infra"
    ],
-   "date": "2026-12-18",
-   "url": "https://arxiv.org/abs/2612.30153v1",
-   "id": "26605e70362b"
+   "date": "2026-12-21",
+   "url": "https://arxiv.org/abs/2612.34533v1",
+   "id": "b66913e87699"
   },
   {
    "src": "paper",
    "sev": "med",
-   "title": "Depth Is a Privacy Surface: Auditing, Unlearning, and Controlling Privacy in Looped Language Models",
-   "sum": "Looped language models scale test-time compute by iterating a weight-tied core across recurrent steps, with optional early exit on easy tokens. Because every step decodes through the shared output head, early exit can serve intermediate steps directly to users, yet existing privacy tools inspect only the final step. We argue that recurren",
+   "title": "Runtime Monitoring of Automated Cyber Response under Action-Dependent Evidence Loss",
+   "sum": "In this paper, we study the admission of automated response actions in security operations centres when the actions themselves remove the evidence that later decisions need. Playbooks and language-model agents select responses at run time, such as blocking addresses and isolating hosts, and each response changes the network and the teleme",
+   "topics": [
+    "model",
+    "agents"
+   ],
+   "why": [
+    "Frontier release / original system",
+    "Agent harness / eval / infra"
+   ],
+   "date": "2026-12-21",
+   "url": "https://arxiv.org/abs/2612.34521v1",
+   "id": "6f247ce422f8"
+  },
+  {
+   "src": "paper",
+   "sev": "high",
+   "title": "REPLAIER: Investigation of Cross-platform Isolation and Monitoring Mechanisms for AI Agents",
+   "sum": "AI agents execute code, commands, and API calls chosen by an LLM. Prompt injection or hallucination can steer the LLM's decisions toward malicious actions. Existing defenses are limited: guardrails are probabilistic, and monitoring models can be prompt-injected. Sandboxes limit the tool's capability and reach, but their isolation mechanis",
+   "topics": [
+    "models",
+    "prompt-injection",
+    "guardrails",
+    "injection",
+    "agent",
+    "agents",
+    "harness",
+    "tracing"
+   ],
+   "why": [
+    "Frontier release / original system",
+    "AI red teaming / attack & defense",
+    "Agent harness / eval / infra"
+   ],
+   "date": "2026-12-21",
+   "url": "https://arxiv.org/abs/2612.34437v1",
+   "id": "825a98a59c31"
+  },
+  {
+   "src": "paper",
+   "sev": "high",
+   "title": "When Text Dominates: Understanding and Designing Dual-Key Backdoors in MLLMs",
+   "sum": "Dual-key backdoors in multimodal large language models (MLLMs) aim to elicit an attacker-chosen response only when image and text triggers appear together. We investigate whether this joint requirement can be learned with low-amplitude universal adversarial perturbations (UAPs) that limit visible image changes. We find that activation can",
    "topics": [
     "model",
     "models",
-    "framework",
-    "fine-tuning"
+    "multimodal",
+    "fine-tuning",
+    "adversarial",
+    "backdoor"
+   ],
+   "why": [
+    "Frontier release / original system",
+    "AI red teaming / attack & defense"
+   ],
+   "date": "2026-12-21",
+   "url": "https://arxiv.org/abs/2612.34403v1",
+   "id": "52bec446d78a"
+  },
+  {
+   "src": "paper",
+   "sev": "high",
+   "title": "BadPhoneAgent: Benchmarking and Jailbreaking Phone-Use Agents for Social Media Misuse",
+   "sum": "Phone-use agents operate mobile apps through native GUIs, giving them access to functions that social platforms rarely expose through public APIs, such as reporting. Abuse of these functions relies heavily on human labor, and phone-use agents could substantially reduce its cost. Yet existing benchmarks rely on mock apps that offer limited",
+   "topics": [
+    "model",
+    "models",
+    "open-source",
+    "frontier",
+    "gpt",
+    "claude",
+    "jailbreaking",
+    "alignment",
+    "agents",
+    "benchmark",
+    "benchmarks"
+   ],
+   "why": [
+    "Frontier release / original system",
+    "AI red teaming / attack & defense",
+    "Agent harness / eval / infra"
+   ],
+   "date": "2026-12-21",
+   "url": "https://arxiv.org/abs/2612.34327v1",
+   "id": "53c0e83c63ba"
+  },
+  {
+   "src": "paper",
+   "sev": "med",
+   "title": "BEACON: A Scalable System for Investigating Generative AI Abuse",
+   "sum": "Threat actors evade the safeguards of generative AI services by rephrasing, translating, obscuring, or splitting refused requests until a variant passes. When an incident is declared, responders must find policy-violating activity across millions of requests, yet per-request detectors miss these variants, and exhaustive human review is in",
+   "topics": [
+    "embeddings"
    ],
    "why": [
     "Frontier release / original system"
    ],
-   "date": "2026-12-18",
-   "url": "https://arxiv.org/abs/2612.30129v1",
-   "id": "7b41d3606c1f"
+   "date": "2026-12-21",
+   "url": "https://arxiv.org/abs/2612.34309v1",
+   "id": "534f4c3d2a5f"
   },
   {
    "src": "paper",
    "sev": "med",
-   "title": "Unlearning Mimicry Attack: On the Limits of Black-Box Unlearning Verification",
-   "sum": "Machine unlearning promises to make a deployed model forget a user's records, but the procedure runs inside the provider's infrastructure, so the party requesting deletion can check only what the prediction API returns. The auditing methods proposed for unlearning read that behavior on the assumption that the provider ran the procedure it",
+   "title": "PACT: Watermarking Jev-like Decision Models via Private Semantic Conventions",
+   "sum": "Large language models (LLMs) are now built into applications and agents that make small decisions, such as where to route a request. System One models such as Jev are trained for these decisions: an application asks the model questions and acts on the answers. A third party may illegally obtain an owner's model and deploy it in its own ap",
+   "topics": [
+    "model",
+    "models",
+    "release",
+    "framework",
+    "agents"
+   ],
+   "why": [
+    "Frontier release / original system",
+    "Agent harness / eval / infra"
+   ],
+   "date": "2026-12-21",
+   "url": "https://arxiv.org/abs/2612.34308v1",
+   "id": "16738e5e6e5a"
+  },
+  {
+   "src": "paper",
+   "sev": "med",
+   "title": "When CAPTCHA Bots Behave Like Humans: Limits of Server-Side Detection",
+   "sum": "AI models now solve many deployed CAPTCHAs, so a correct answer no longer shows that a person answered. A site that serves its own challenges can still look at how the answers arrive. Its server records when each challenge was answered, how long the client took and whether the answer was correct. We study how well bots can be detected fro",
    "topics": [
     "model",
     "models",
@@ -822,9 +759,117 @@
     "Frontier release / original system",
     "Agent harness / eval / infra"
    ],
-   "date": "2026-12-18",
-   "url": "https://arxiv.org/abs/2612.30059v1",
-   "id": "4fa64583384f"
+   "date": "2026-12-21",
+   "url": "https://arxiv.org/abs/2612.34291v1",
+   "id": "011a9a44c590"
+  },
+  {
+   "src": "paper",
+   "sev": "high",
+   "title": "SoK: Listen, Reason, Bypass -- Revisiting Audio CAPTCHA Security in the Era of Large Audio-Language Models",
+   "sum": "Audio CAPTCHAs provide an accessible alternative to visual CAPTCHAs, while traditional transcription-based CAPTCHAs have been broken by automatic speech recognition (ASR). Recent designs improve resistance to ASR-based attacks through adversarial interferences or reasoning-based tasks; however, the emergence of large audio-language models",
+   "topics": [
+    "models",
+    "adversarial",
+    "evaluation",
+    "benchmark"
+   ],
+   "why": [
+    "Frontier release / original system",
+    "AI red teaming / attack & defense",
+    "Agent harness / eval / infra"
+   ],
+   "date": "2026-12-21",
+   "url": "https://arxiv.org/abs/2612.34134v1",
+   "id": "0799bdea336c"
+  },
+  {
+   "src": "paper",
+   "sev": "med",
+   "title": "Private and Verifiable Execution at the Edge: A Defense-in-Depth Architecture for Trusted Computing",
+   "sum": "Latency-sensitive edge applications must preserve confidentiality and execution integrity without placing costly independent verification on the critical path. Trusted Execution Environments (TEEs) provide hardware-enforced isolation and remote attestation but rely on hardware and firmware trust assumptions and remain vulnerable to vendor",
+   "topics": [
+    "model",
+    "agents",
+    "benchmark"
+   ],
+   "why": [
+    "Frontier release / original system",
+    "Agent harness / eval / infra"
+   ],
+   "date": "2026-12-21",
+   "url": "https://arxiv.org/abs/2612.34087v1",
+   "id": "daf7b2aeb6a5"
+  },
+  {
+   "src": "paper",
+   "sev": "med",
+   "title": "Watermarking Values, Not Tokens: Distribution-Free Verification for LLM Time-Series Forecasts",
+   "sum": "Language models can forecast a time series by sampling an ensemble of trajectories. Rounding the predictions or reordering the trajectories can erase a watermark tied to the original token sequence. An autoregressive model can also propagate a single watermark edit through the rest of a trajectory, distorting later predictions. We introdu",
+   "topics": [
+    "model",
+    "models",
+    "released",
+    "evaluation"
+   ],
+   "why": [
+    "Frontier release / original system",
+    "Agent harness / eval / infra"
+   ],
+   "date": "2026-12-21",
+   "url": "https://arxiv.org/abs/2612.34075v1",
+   "id": "6a72edbf42dc"
+  },
+  {
+   "src": "paper",
+   "sev": "med",
+   "title": "A Policy-as-Code Framework for CRA and NIS2 Compliance Tracking: Design and Early Deployment in a National Public-Sector Pilot",
+   "sum": "The Cyber Resilience Act (CRA) and the NIS2 Directive impose overlapping obligations on product manufacturers and on essential and important entities, including public administrations, across the European Union. National transposition laws further change scope, deadlines and evidence requirements. Generic governance, risk and compliance t",
+   "topics": [
+    "model",
+    "framework",
+    "agent",
+    "workflow"
+   ],
+   "why": [
+    "Frontier release / original system",
+    "Agent harness / eval / infra"
+   ],
+   "date": "2026-12-21",
+   "url": "https://arxiv.org/abs/2612.33848v1",
+   "id": "3890322c9fc3"
+  },
+  {
+   "src": "release",
+   "sev": "high",
+   "title": "New repo: langchain-ai/ai-teammate",
+   "sum": "A LangSmith Managed Agent template for Slack.",
+   "topics": [
+    "agent"
+   ],
+   "why": [
+    "Frontier release / original system",
+    "Agent harness / eval / infra"
+   ],
+   "date": "2026-12-22",
+   "url": "https://github.com/langchain-ai/ai-teammate",
+   "id": "533a18e4b8cc"
+  },
+  {
+   "src": "release",
+   "sev": "high",
+   "title": "New repo: langchain-ai/ai-safety",
+   "sum": "Code accompanying LangChain's AI safety research reports.",
+   "topics": [
+    "ai-safety"
+   ],
+   "why": [
+    "Frontier release / original system",
+    "AI red teaming / attack & defense"
+   ],
+   "date": "2026-12-22",
+   "url": "https://github.com/langchain-ai/ai-safety",
+   "id": "6bcaaaa7a759"
   },
   {
    "src": "release",
@@ -914,8 +959,23 @@
   {
    "src": "release",
    "sev": "high",
+   "title": "From Prompt to Action: Agentic Control of Microduck in Isaac Sim and Jetson Orin Nano",
+   "sum": "",
+   "topics": [
+    "agentic"
+   ],
+   "why": [
+    "Agent harness / eval / infra"
+   ],
+   "date": "2026-12-21",
+   "url": "https://huggingface.co/blog/nvidia/from-prompt-to-action-agentic-control-of-microduck",
+   "id": "a99803749f59"
+  },
+  {
+   "src": "release",
+   "sev": "high",
    "title": "nvidia/Nemotron-Labs-Cascade-3-30B-A3B",
-   "sum": "Trending model · 599 likes · text-generation",
+   "sum": "Trending model · 781 likes · text-generation",
    "topics": [
     "model"
    ],
@@ -1041,52 +1101,6 @@
    "date": "2026-12-17",
    "url": "https://github.com/langchain-ai/robin-mda-template",
    "id": "0d07df2e70c1"
-  },
-  {
-   "src": "release",
-   "sev": "high",
-   "title": "Granite Switch 4.1.2: Augmenting Frontier Models with Granite Switch",
-   "sum": "",
-   "topics": [
-    "models",
-    "frontier"
-   ],
-   "why": [
-    "Frontier release / original system"
-   ],
-   "date": "2026-12-17",
-   "url": "https://huggingface.co/blog/ibm-granite/granite-switch-4-1-2",
-   "id": "431dc27a988b"
-  },
-  {
-   "src": "release",
-   "sev": "high",
-   "title": "Mapping the AI Evaluation Ecosystem: Expertise, Access and Openness",
-   "sum": "",
-   "topics": [
-    "evaluation"
-   ],
-   "why": [
-    "Agent harness / eval / infra"
-   ],
-   "date": "2026-12-17",
-   "url": "https://huggingface.co/blog/mapping-evaluation-ecosystem",
-   "id": "95f515ca2a5e"
-  },
-  {
-   "src": "release",
-   "sev": "high",
-   "title": "SmolSwarm: learning to collaborate through self-distillation",
-   "sum": "",
-   "topics": [
-    "distillation"
-   ],
-   "why": [
-    "Frontier release / original system"
-   ],
-   "date": "2026-12-17",
-   "url": "https://huggingface.co/blog/smolswarm",
-   "id": "755825b42d89"
   }
  ]
 }
