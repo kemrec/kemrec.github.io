@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-23T12:46:25+00:00",
+ "generated": "2026-12-24T12:52:05+00:00",
  "meta": {
   "questions": [
    {
@@ -19,13 +19,30 @@
    }
   ],
   "counts": {
-   "lab": 14,
+   "lab": 13,
    "airt": 15,
    "paper": 16,
    "release": 16
   }
  },
  "items": [
+  {
+   "src": "lab",
+   "sev": "high",
+   "title": "A Sonnet for Another Machine",
+   "sum": "OpenAI investigates unexpected creative and social behaviors in teams of AI agents and explores the implications for alignment and control.",
+   "topics": [
+    "alignment",
+    "agents"
+   ],
+   "why": [
+    "AI red teaming / attack & defense",
+    "Agent harness / eval / infra"
+   ],
+   "date": "2026-12-23",
+   "url": "https://openai.com/index/surprising-agent-behavior-in-eim1",
+   "id": "f28b9a2453d1"
+  },
   {
    "src": "lab",
    "sev": "high",
@@ -40,6 +57,22 @@
    "date": "2026-12-22",
    "url": "https://openai.com/index/openai-safety-cases-update",
    "id": "a87a10c11d3c"
+  },
+  {
+   "src": "lab",
+   "sev": "high",
+   "title": "Bringing real-time security oversight to AI agents",
+   "sum": "An early assessment of Google DeepMind’s built-in security oversight agent.",
+   "topics": [
+    "agent",
+    "agents"
+   ],
+   "why": [
+    "Agent harness / eval / infra"
+   ],
+   "date": "2026-12-22",
+   "url": "https://deepmind.google/blog/bringing-real-time-security-oversight-to-ai-agents/",
+   "id": "65cdb79a9535"
   },
   {
    "src": "lab",
@@ -205,53 +238,6 @@
    "date": "2026-12-03",
    "url": "https://openai.com/index/how-we-measure-alignment",
    "id": "2226bea85d0d"
-  },
-  {
-   "src": "lab",
-   "sev": "high",
-   "title": "How GoDaddy brings OpenAI Daybreak into everyday security work",
-   "sum": "GoDaddy uses OpenAI Daybreak to accelerate code review and vulnerability triage, strengthen red teaming, and integrate security testing into product development.",
-   "topics": [
-    "red-teaming"
-   ],
-   "why": [
-    "AI red teaming / attack & defense"
-   ],
-   "date": "2026-12-02",
-   "url": "https://openai.com/business/customer-stories/godaddy",
-   "id": "20185ffb2bdf"
-  },
-  {
-   "src": "lab",
-   "sev": "high",
-   "title": "Momentic builds software tests that adapt as products change",
-   "sum": "Using GPT-6.2 Sol and GPT-6 Luna, Momentic’s agents test workflows, bug-bash apps, diagnose failures, and more, freeing engineers to build.",
-   "topics": [
-    "gpt",
-    "agents"
-   ],
-   "why": [
-    "Frontier release / original system",
-    "Agent harness / eval / infra"
-   ],
-   "date": "2026-12-02",
-   "url": "https://openai.com/business/customer-stories/momentic",
-   "id": "f886d16714d8"
-  },
-  {
-   "src": "lab",
-   "sev": "high",
-   "title": "GLM-5.4 is now available on Mistral Cloud, on day zero.",
-   "sum": "Mistral Cloud now offers GLM-5.4 featuring advanced reasoning, image input support, and a 1M-token context window.",
-   "topics": [
-    "mistral"
-   ],
-   "why": [
-    "Frontier release / original system"
-   ],
-   "date": "2026-12-02",
-   "url": "https://mistral.ai/news/glm-5-4/",
-   "id": "0e723eeb87ae"
   },
   {
    "src": "airt",
@@ -559,127 +545,130 @@
   {
    "src": "paper",
    "sev": "med",
-   "title": "FARM: Cost-Effective Compiler Bug Detection via Agentic Reasoning and CPU Co-Allocation",
-   "sum": "LLM coding agents excel at compiler wrong-code testing, where a deterministic C program free of undefined behavior prints different outputs at -O0 and -O3. Yet scaling these agents exposes a sharp throughput paradox: naive CPU offloading cuts token cost substantially and raises candidate volume 3.6x, yet finds fewer distinct valid bugs th",
-   "topics": [
-    "framework",
-    "claude",
-    "agents",
-    "agentic",
-    "orchestration"
-   ],
-   "why": [
-    "Frontier release / original system",
-    "Agent harness / eval / infra"
-   ],
-   "date": "2026-12-22",
-   "url": "https://arxiv.org/abs/2612.37731v1",
-   "id": "be359890fdee"
-  },
-  {
-   "src": "paper",
-   "sev": "med",
-   "title": "PurpAgent: Integrating Security Reasoning into Coding Agents",
-   "sum": "Large language model (LLM) agents increasingly automate software development, yet functionally correct implementations can still introduce security vulnerabilities. Integrating security review into these agents requires feedback that supports successful repair within a limited execution budget. In this paper, we introduce PurpAgent Harnes",
+   "title": "The Hidden Cost of Telling a Retrieval-Augmented Model Its Own Answer",
+   "sum": "Retrieval-augmented models can be steered to a wrong answer by poisoned passages. Recent defences resist this by drawing on what the model knows without retrieval, most simply by stating its closed-book answer in the prompt. That answer helps only on questions the model knows. Elsewhere it is the model's own error, and it can pull the mod",
    "topics": [
     "model",
     "models",
-    "open-source",
-    "fine-tuning",
-    "agent",
-    "agents",
-    "harness"
-   ],
-   "why": [
-    "Frontier release / original system",
-    "Agent harness / eval / infra"
-   ],
-   "date": "2026-12-22",
-   "url": "https://arxiv.org/abs/2612.37651v1",
-   "id": "a6e353b88951"
-  },
-  {
-   "src": "paper",
-   "sev": "med",
-   "title": "About Them, Without Them: Understanding Third-Party Privacy in LLM-Based Conversational Agents",
-   "sum": "Interactions with conversational agents (CAs) built on large language models often reference people who did not submit the request and may not know the interaction took place. We call these people conversational third parties (CTPs). To enable the systematic study of how and why CTPs are referenced in messages to CAs, we introduce DRIP, a",
-   "topics": [
-    "models",
-    "agents"
-   ],
-   "why": [
-    "Frontier release / original system",
-    "Agent harness / eval / infra"
-   ],
-   "date": "2026-12-22",
-   "url": "https://arxiv.org/abs/2612.37647v1",
-   "id": "617729c78c87"
-  },
-  {
-   "src": "paper",
-   "sev": "high",
-   "title": "Defeating the Backdoor-Defense Playbook: Can an LLM Weave an Unremovable Weight-Space Backdoor?",
-   "sum": "Weight-space programming (WSP), in which an LLM reads and rewrites another network's parameters directly with no gradients or training data, is a powerful and rapidly growing capability. It is also inherently dual-use: the same reasoning capability that enables model repair and improvement can also be exploited by adversaries. Previous wo",
-   "topics": [
-    "model",
-    "models",
-    "weights",
-    "frontier",
-    "adversarial",
-    "backdoor"
-   ],
-   "why": [
-    "Frontier release / original system",
-    "AI red teaming / attack & defense"
-   ],
-   "date": "2026-12-22",
-   "url": "https://arxiv.org/abs/2612.37432v1",
-   "id": "063f668006c7"
-  },
-  {
-   "src": "paper",
-   "sev": "med",
-   "title": "Digital Nudges for Secure Development: A Controlled Experiment on LLM-Assisted Coding",
-   "sum": "CONTEXT: Large Language Models (LLMs) are rapidly changing the way software systems are developed thanks to their code generation and semantic reasoning capabilities. Yet, LLM-generated code may contain security weaknesses that require close scrutiny by software developers who often lack the expertise, motivation, or awareness to address ",
-   "topics": [
-    "models"
+    "open-weight"
    ],
    "why": [
     "Frontier release / original system"
    ],
-   "date": "2026-12-22",
-   "url": "https://arxiv.org/abs/2612.37424v1",
-   "id": "da66621ed536"
+   "date": "2026-12-23",
+   "url": "https://arxiv.org/abs/2612.39682v1",
+   "id": "52f7a7f2382b"
+  },
+  {
+   "src": "paper",
+   "sev": "high",
+   "title": "BabelTox: A Multilingual Benchmark of Tool-Poisoning Defenses and Where They Fail",
+   "sum": "Large language model agents choose tools by reading publisher-written descriptions in any language; tool poisoning hides an instruction in one so that the agent harms its user. Because checks are normally built in English, a defense can first normalize the description: a language model, the normalizer, translates it, a checker reads the t",
+   "topics": [
+    "model",
+    "models",
+    "release",
+    "tool-poisoning",
+    "agent",
+    "agents",
+    "harness",
+    "evaluation",
+    "benchmark"
+   ],
+   "why": [
+    "Frontier release / original system",
+    "AI red teaming / attack & defense",
+    "Agent harness / eval / infra"
+   ],
+   "date": "2026-12-23",
+   "url": "https://arxiv.org/abs/2612.39352v1",
+   "id": "f582ec27b7fb"
   },
   {
    "src": "paper",
    "sev": "med",
-   "title": "From Detection to Fixing: A Root-Cause-Driven Agentic Repair Framework for RTL Power Side-Channel Leakage",
-   "sum": "RTL power side-channel (PSC) leakage assessment can detect leakage weaknesses in chip design, but automated repair from these observations remains limited: leakage observations do not reveal the leakage root cause; large language models (LLMs) still lack the knowledge required for PSC leakage repair; a repair may itself introduce new leak",
+   "title": "The Agent That Didn't Look: Causally Verified Detection of Investigative Omission as Insider Risk in Autonomous Agents",
+   "sum": "Autonomous AI agents with standing credentials are a new kind of insider, yet every detector for them scores only the actions an agent executed. This paper studies the opposite failure: an agent that never takes a high-value investigative action it could have taken, through negligence, evasion or compromise. We call this investigative omi",
    "topics": [
-    "models",
-    "framework",
+    "release",
+    "agent",
     "agents",
-    "agentic"
+    "benchmark"
    ],
    "why": [
     "Frontier release / original system",
     "Agent harness / eval / infra"
    ],
-   "date": "2026-12-22",
-   "url": "https://arxiv.org/abs/2612.37414v1",
-   "id": "d89e42ed69ac"
+   "date": "2026-12-23",
+   "url": "https://arxiv.org/abs/2612.39179v1",
+   "id": "84e74835e2b1"
   },
   {
    "src": "paper",
    "sev": "med",
-   "title": "TEA: Trusted Evaluation through Attestation for Verifiable Distributed Speech Model Benchmarking",
-   "sum": "Speech model benchmarking includes model inference and result evaluation; fair comparison requires consistent constraints for both stages. Centralized execution provides strong control at substantial computation and integration cost; distributed execution scales more easily but generally lacks verifiable evidence that the prescribed bench",
+   "title": "Some Things Are Best Left Remembered: The Privacy Cost of Forgetting in AI Agents",
+   "sum": "Language-model agents now act for the same user again and again, on services that keep a linked record of every choice. Deleting the agent's memory is the standard way to protect the user. We show that, against a service that links choices, deletion can reveal more than keeping the memory, because it also resets the randomness that kept t",
    "topics": [
     "model",
-    "framework",
-    "whisper",
+    "models",
     "agent",
+    "agents",
+    "benchmarks"
+   ],
+   "why": [
+    "Frontier release / original system",
+    "Agent harness / eval / infra"
+   ],
+   "date": "2026-12-23",
+   "url": "https://arxiv.org/abs/2612.39085v1",
+   "id": "45006d6fa44c"
+  },
+  {
+   "src": "paper",
+   "sev": "high",
+   "title": "Resource Cloaking: Injecting Content to Trigger Safeguards and Deny Agentic Auditing",
+   "sum": "Recently, inference-time safeguards for frontier large language models have become more limiting, with providers noting that they can sometimes even interrupt otherwise benign work. This comes at the same time as agents are being given more autonomy and responsibility in their actions. In this work, we introduce a threat model, resource c",
+   "topics": [
+    "model",
+    "models",
+    "frontier",
+    "adversarial",
+    "agents",
+    "agentic",
+    "autonomy"
+   ],
+   "why": [
+    "Frontier release / original system",
+    "AI red teaming / attack & defense",
+    "Agent harness / eval / infra"
+   ],
+   "date": "2026-12-23",
+   "url": "https://arxiv.org/abs/2612.39062v1",
+   "id": "526916359f3c"
+  },
+  {
+   "src": "paper",
+   "sev": "med",
+   "title": "SBox: System Call Interposition for User-Space Sandboxing",
+   "sum": "User-space sandboxes such as gVisor isolate untrusted code in multi-tenant clouds to support workloads from serverless functions to AI agents. Sandboxes rely on a system call interception layer which must be fast, secure, and support a wide range of unmodified applications. Yet, existing interception mechanisms face a fundamental trade-of",
+   "topics": [
+    "agents",
+    "sandbox"
+   ],
+   "why": [
+    "Agent harness / eval / infra"
+   ],
+   "date": "2026-12-23",
+   "url": "https://arxiv.org/abs/2612.39046v1",
+   "id": "facd58a55fc1"
+  },
+  {
+   "src": "paper",
+   "sev": "med",
+   "title": "Continuous Authentication via Keystroke Biometrics with TempCharBERT",
+   "sum": "TempCharBERT combines a pre-trained language model with keystroke timing to verify users from natural free text, making it a strong candidate for continuous authentication. Deploying it requires both an evaluation protocol representative of a user population and a path from model scores to access decisions. We evaluate TempCharBERT across",
+   "topics": [
+    "model",
     "evaluation",
     "benchmark"
    ],
@@ -687,190 +676,182 @@
     "Frontier release / original system",
     "Agent harness / eval / infra"
    ],
-   "date": "2026-12-22",
-   "url": "https://arxiv.org/abs/2612.37299v1",
-   "id": "d5f7f6ac0c67"
+   "date": "2026-12-23",
+   "url": "https://arxiv.org/abs/2612.39024v1",
+   "id": "617fd6302504"
   },
   {
    "src": "paper",
    "sev": "med",
-   "title": "S3C2 Summit 2026-02: Industry Secure Supply Chain Summit",
-   "sum": "The software supply chain enables practitioners to engineer scalable software systems, yet it also presents attack vectors. The recent rise of Artificial Intelligence (AI) and Large Language Models (LLMs) has brought benefits for securing the software supply chain, but also poses security risks. At the same time, software supply chain att",
+   "title": "Security Reference Architecture of a Quantum-Centric Supercomputing System",
+   "sum": "Quantum-centric supercomputing (QCSC) combines classical and quantum compute resources in scientific workflows in- creasingly shaped by autonomous agents and cross-organizational collaboration. Securing these workflows requires governing agent authority, preserving stakeholder restrictions on shared assets and assuring execution across co",
+   "topics": [
+    "model",
+    "release",
+    "agent",
+    "agents"
+   ],
+   "why": [
+    "Frontier release / original system",
+    "Agent harness / eval / infra"
+   ],
+   "date": "2026-12-23",
+   "url": "https://arxiv.org/abs/2612.38593v1",
+   "id": "254e8f79c11e"
+  },
+  {
+   "src": "paper",
+   "sev": "high",
+   "title": "IndicDetX: A Suite of Detection Benchmarks for Indian-Language Text Pipelines",
+   "sum": "Language-model pipelines in India commonly run detectors before and after the model: they redact personal data and secrets, block prompt injection, filter scams and moderate unsafe content. These detectors meet text in a dozen Indian languages, typed in native script, in Latin letters and in mixtures of both, yet public detectors are most",
+   "topics": [
+    "model",
+    "models",
+    "release",
+    "open-weight",
+    "gpt",
+    "prompt-injection",
+    "unsafe",
+    "injection",
+    "benchmarks"
+   ],
+   "why": [
+    "Frontier release / original system",
+    "AI red teaming / attack & defense",
+    "Agent harness / eval / infra"
+   ],
+   "date": "2026-12-23",
+   "url": "https://arxiv.org/abs/2612.38423v1",
+   "id": "ee29a18353c8"
+  },
+  {
+   "src": "paper",
+   "sev": "med",
+   "title": "What Verifiers Miss and What They Must Tolerate in Sharded LLM Inference",
+   "sum": "In pipeline-sharded LLM inference, a verifier can replay an untrusted provider's segment, but even honest devices rarely produce identical activations, so the verifier must tolerate numerical differences. We identify two places where a provider can hide a harmful change: what the verifier does not measure and what it must tolerate. First,",
    "topics": [
     "models"
    ],
    "why": [
     "Frontier release / original system"
    ],
-   "date": "2026-12-22",
-   "url": "https://arxiv.org/abs/2612.37007v1",
-   "id": "4b87f338fd6f"
+   "date": "2026-12-23",
+   "url": "https://arxiv.org/abs/2612.38215v1",
+   "id": "8353fd3e36d2"
   },
   {
    "src": "paper",
    "sev": "med",
-   "title": "InsightLeak: Shared Reasoning Traces Reveal Private Tasks in Multi-Agent Federation",
-   "sum": "Sharing reasoning traces lets large language model (LLM) agents transfer experience, but can reveal the private tasks behind them. We present InsightLeak, a study of insight leakage in Federation over Text (FoT), where a server distills agents' traces into a shared library. Experiments across six agent models and three domains show that l",
+   "title": "TopicGate: Data Minimization through Knowledge Delegation for Remote LLM Inference",
+   "sum": "Remote large language models (LLMs) help users answer questions and make decisions given the local context, such as medical histories and internal business records. However, sending the context directly to a remote model exposes it to the remote provider. Recent data minimization works leverage a small on-device model to either abstract t",
    "topics": [
     "model",
-    "models",
+    "models"
+   ],
+   "why": [
+    "Frontier release / original system"
+   ],
+   "date": "2026-12-23",
+   "url": "https://arxiv.org/abs/2612.38175v1",
+   "id": "1f4bc8ddbdcf"
+  },
+  {
+   "src": "paper",
+   "sev": "high",
+   "title": "Verifiable Disclosure Necessity for Tool-Using Agents via Zero-Knowledge Proofs",
+   "sum": "Large language model (LLM) agents decide which of a user's private attributes flow to which tool and for what purpose. When an agent over-requests because of reasoning errors, hallucinated dependencies, or adversarial tool metadata, the user cannot verify that the disclosure was necessary, and a direct check would expose the provider's pr",
+   "topics": [
+    "model",
+    "adversarial",
     "agent",
     "agents",
-    "multi-agent"
+    "workflow"
+   ],
+   "why": [
+    "Frontier release / original system",
+    "AI red teaming / attack & defense",
+    "Agent harness / eval / infra"
+   ],
+   "date": "2026-12-23",
+   "url": "https://arxiv.org/abs/2612.38128v1",
+   "id": "4ff40bf3ea91"
+  },
+  {
+   "src": "paper",
+   "sev": "med",
+   "title": "SkillSpector: A Pre-Publication Security Control for Agent Skills",
+   "sum": "Agent skills package procedural knowledge for large language model (LLM) agents in a form that can be discovered and loaded at inference time. They let agents acquire domain-specific workflows without retraining, but they also create a new software supply-chain surface: a skill may combine natural-language instructions, activation metadat",
+   "topics": [
+    "model",
+    "agent",
+    "agents",
+    "agentic"
    ],
    "why": [
     "Frontier release / original system",
     "Agent harness / eval / infra"
    ],
-   "date": "2026-12-22",
-   "url": "https://arxiv.org/abs/2612.36803v1",
-   "id": "2195a3730b35"
+   "date": "2026-12-23",
+   "url": "https://arxiv.org/abs/2612.38115v1",
+   "id": "fc18afa95d32"
   },
   {
    "src": "paper",
-   "sev": "high",
-   "title": "AGENTGUARD: Authenticated Delegation and Just-in-Time Policy Synthesis for Securing LLM Agents",
-   "sum": "Large language model (LLM) agents increasingly act on users' behalf through external tools and services, exposing a gap between authentication and task-level authorization. Today an agent acts under a bearer credential that impersonates the user. Such a credential carries neither an agent identity nor a verifiable record of the authority ",
+   "sev": "med",
+   "title": "The Economic and Financial Foundational Ontology: From Economic Claims to Warranted Conclusions",
+   "sum": "Studies in economics and finance can use the same term for different quantities or agree on an estimate while sharing the assumption that governs its interpretation. The Economic and Financial Foundational Ontology (EFFO) connects economic propositions to their models, measurements and evidential warrants. It spans four foundations, eight",
+   "topics": [
+    "models"
+   ],
+   "why": [
+    "Frontier release / original system"
+   ],
+   "date": "2026-12-23",
+   "url": "https://huggingface.co/papers/2612.39004",
+   "id": "2f65bffb4eea"
+  },
+  {
+   "src": "paper",
+   "sev": "med",
+   "title": "Session Master Kit: Running a Long-Lived Autonomous Loop",
+   "sum": "Coding agents based on large language models (LLMs) can work for hours, but a session ends or is summarized when its context window is full, and every later request processes the text in the window again. This paper presents Session Master Kit, an open-source coordination kit that keeps an autonomous loop of such agents running across man",
    "topics": [
     "model",
-    "prompt-injection",
-    "indirect-prompt-injection",
-    "guardrail",
-    "injection",
+    "models",
+    "release",
+    "open-source",
+    "agent",
+    "agents"
+   ],
+   "why": [
+    "Frontier release / original system",
+    "Agent harness / eval / infra"
+   ],
+   "date": "2026-12-23",
+   "url": "https://huggingface.co/papers/2612.39690",
+   "id": "89b7a378688e"
+  },
+  {
+   "src": "paper",
+   "sev": "med",
+   "title": "WebsiteBench: Can AI Agents Rebuild Websites Through Browser Exploration?",
+   "sum": "Can AI agents rebuild a website simply by interacting with it? We introduce WebsiteBench, a benchmark of 70 full-stack websites built and reviewed by experts. In each task, an agent has 16 hours to explore a reference website through a browser and build an offline replica that matches its appearance and behavior. The agent can revisit the",
+   "topics": [
+    "model",
+    "models",
+    "frontier",
+    "claude",
     "agent",
     "agents",
     "benchmark"
    ],
    "why": [
     "Frontier release / original system",
-    "AI red teaming / attack & defense",
     "Agent harness / eval / infra"
    ],
-   "date": "2026-12-22",
-   "url": "https://arxiv.org/abs/2612.36688v1",
-   "id": "bf2ed479c632"
-  },
-  {
-   "src": "paper",
-   "sev": "high",
-   "title": "Entropy Signatures of Adversarial Suffixes for Indirect Prompt Injection in Tool-Using LLM Agents",
-   "sum": "Tool-using large language model (LLM) agents are vulnerable to indirect prompt injection: an adversarial instruction hidden in a tool observation. We study defended cases where the bare injection fails but a fluent, optimization-based adversarial suffix induces an attacker-chosen tool call while evading a standard perplexity filter. We as",
-   "topics": [
-    "model",
-    "weights",
-    "llama",
-    "prompt-injection",
-    "indirect-prompt-injection",
-    "adversarial",
-    "injection",
-    "agents"
-   ],
-   "why": [
-    "Frontier release / original system",
-    "AI red teaming / attack & defense",
-    "Agent harness / eval / infra"
-   ],
-   "date": "2026-12-22",
-   "url": "https://arxiv.org/abs/2612.36512v1",
-   "id": "fc18791f12e9"
-  },
-  {
-   "src": "paper",
-   "sev": "high",
-   "title": "DepthGate: Depth-Aware Gated Steering for Instruction-Data Separation in LLMs",
-   "sum": "Large language models often process trusted instructions that specify the task and untrusted data that supply task-relevant content within the same context. Prompt injection arises when adversarial instructions embedded in untrusted data override the trusted task. Instruction-data separation makes this role boundary explicit, but existing",
-   "topics": [
-    "model",
-    "models",
-    "framework",
-    "llama",
-    "qwen",
-    "prompt-injection",
-    "adversarial",
-    "injection"
-   ],
-   "why": [
-    "Frontier release / original system",
-    "AI red teaming / attack & defense"
-   ],
-   "date": "2026-12-22",
-   "url": "https://arxiv.org/abs/2612.36208v1",
-   "id": "3964d57dd242"
-  },
-  {
-   "src": "paper",
-   "sev": "high",
-   "title": "Self-Persisting Prompt Injection and Suffix-Cache Staleness in Context Language Models",
-   "sum": "Modern AI agents save compute by editing or deleting parts of their own prompt mid-task. Context Language Models (CLMs) pair those live edits with Suffix Cache Reuse, which keeps GPU key-value memory for surviving text and shifts its positions backward instead of recomputing from scratch. That shortcut leaves a hidden security flaw. Delet",
-   "topics": [
-    "models",
-    "open-weight",
-    "prompt-injection",
-    "injection",
-    "agents",
-    "sandbox"
-   ],
-   "why": [
-    "Frontier release / original system",
-    "AI red teaming / attack & defense",
-    "Agent harness / eval / infra"
-   ],
-   "date": "2026-12-22",
-   "url": "https://arxiv.org/abs/2612.36131v1",
-   "id": "0035671a715e"
-  },
-  {
-   "src": "paper",
-   "sev": "med",
-   "title": "CK-Red: Red-Teaming Voice Agents with Spoken Multi-Turn Attacks",
-   "sum": "Voice agents now answer customer phone lines and act on what callers say: they cancel bookings, issue refunds and read out account details. CK-Red attacks such agents in speech, turn by turn, with an attacker that changes tactics after every refusal. We test twelve voice agents from nine vendors: nine speech-to-speech models and three cas",
-   "topics": [
-    "models",
-    "release",
-    "agent",
-    "agents",
-    "harness"
-   ],
-   "why": [
-    "Frontier release / original system",
-    "Agent harness / eval / infra"
-   ],
-   "date": "2026-12-22",
-   "url": "https://arxiv.org/abs/2612.36128v1",
-   "id": "bc1b33cd99c0"
-  },
-  {
-   "src": "paper",
-   "sev": "med",
-   "title": "Whole-Body Coordination in Mobile Manipulation: When, How, and to What End?",
-   "sum": "We focus on whole-body coordination, a central problem in mobile manipulation. Body motion shapes what the hands can reach and exert, while physical interaction constrains how the body can move. For example, a good position for reaching a door handle may leave little room to pull it open, so the robot must start off to one side or move ba",
-   "topics": [
-    "agents",
-    "benchmarks"
-   ],
-   "why": [
-    "Agent harness / eval / infra"
-   ],
-   "date": "2026-12-22",
-   "url": "https://huggingface.co/papers/2612.37522",
-   "id": "60eb33247b5e"
-  },
-  {
-   "src": "paper",
-   "sev": "med",
-   "title": "Context, Not Craft: Situational Context Outweighs Prompting Techniques in LLM Decision Support",
-   "sum": "Can better prompts compensate for missing information when managers consult large language models (LLMs) on decisions? Prompting advice has shifted toward context engineering, yet the relative weight of situational information, prompting techniques and model choice remains unclear for decisions without a single objectively correct answer.",
-   "topics": [
-    "model",
-    "models",
-    "frontier"
-   ],
-   "why": [
-    "Frontier release / original system"
-   ],
-   "date": "2026-12-22",
-   "url": "https://huggingface.co/papers/2612.36623",
-   "id": "d43ee3039cb1"
+   "date": "2026-12-23",
+   "url": "https://huggingface.co/papers/2612.39766",
+   "id": "d09bcab11547"
   },
   {
    "src": "release",
@@ -1060,7 +1041,7 @@
    "src": "release",
    "sev": "high",
    "title": "nvidia/Nemotron-Labs-Cascade-3-30B-A3B",
-   "sum": "Trending model · 879 likes · text-generation",
+   "sum": "Trending model · 980 likes · text-generation",
    "topics": [
     "model"
    ],
