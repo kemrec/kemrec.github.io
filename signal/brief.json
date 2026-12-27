@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-26T11:59:58+00:00",
+ "generated": "2026-12-27T12:12:58+00:00",
  "meta": {
   "questions": [
    {
@@ -20,7 +20,7 @@
   ],
   "counts": {
    "lab": 12,
-   "airt": 15,
+   "airt": 14,
    "paper": 16,
    "release": 16
   }
@@ -220,6 +220,25 @@
    "date": "2026-12-07",
    "url": "https://blog.google/innovation-and-ai/technology/developers-tools/kaggle-ai-evaluation-intensive-course-january-2027/",
    "id": "44b6c0061c24"
+  },
+  {
+   "src": "airt",
+   "sev": "crit",
+   "title": "Endings and Beginnings",
+   "sum": "Endings and Beginnings Armin Ronacher's end-of-year review of the current state of agentic engineering and what needs to come next. There's a lot to think about in this one. I share Armin's concern that the people who have opted out of this new world are the people who's voices and experience are most needed to help guide us all in the ri",
+   "topics": [
+    "models",
+    "open-source",
+    "agents",
+    "agentic"
+   ],
+   "why": [
+    "Frontier release / original system",
+    "Agent harness / eval / infra"
+   ],
+   "date": "2026-12-27",
+   "url": "https://simonwillison.net/2026/Dec/27/endings-and-beginnings/",
+   "id": "c209de50fc03"
   },
   {
    "src": "airt",
@@ -491,38 +510,6 @@
    "date": "2026-12-07",
    "url": "https://simonwillison.net/2026/Dec/7/llm-ui-smells/",
    "id": "8027e15487d4"
-  },
-  {
-   "src": "airt",
-   "sev": "high",
-   "title": "Datasette Agent - an AI assistant for analyzing data in SQLite (Datasette Advent Day 5)",
-   "sum": "Datasette Agent - an AI assistant for analyzing data in SQLite (Datasette Advent Day 5) A video introduction to Datasette Agent , the AI assistant for Datasette that can help analyze and explore data held in a SQLite database. This demo also shows Datasette Agent's integration with Datasette Charts , including asking the agent to add anno",
-   "topics": [
-    "agent"
-   ],
-   "why": [
-    "Agent harness / eval / infra"
-   ],
-   "date": "2026-12-05",
-   "url": "https://simonwillison.net/2026/Dec/5/datasette-agent/",
-   "id": "39bcd375b870"
-  },
-  {
-   "src": "airt",
-   "sev": "high",
-   "title": "datasette-llm 0.2a0",
-   "sum": "Release: datasette-llm 0.2a0 Installing Datasette Agent always pulls in the datasette-llm dependency, which itself pulls in LLM . datasette-llm now adds a datasette llm sub-command to Datasette which makes all of the standard LLM commands available. This means that you can configure an API key like this: datasette llm keys set openai # Pa",
-   "topics": [
-    "release",
-    "agent"
-   ],
-   "why": [
-    "Frontier release / original system",
-    "Agent harness / eval / infra"
-   ],
-   "date": "2026-12-05",
-   "url": "https://simonwillison.net/2026/Dec/5/datasette-llm/",
-   "id": "16a2de216bf5"
   },
   {
    "src": "paper",
@@ -838,8 +825,23 @@
   {
    "src": "release",
    "sev": "high",
+   "title": "langchain-ai/langchain langchain-core==1.9.7",
+   "sum": "Changes since langchain-core==1.9.6 release(core): 1.9.7 ( #42663 ) fix(core): default to empty properties in BaseTool.args ( #39916 ) chore(core): add OverRide annotations ( #42582 ) chore(core): bump mypy to 2.5 ( #42538 )",
+   "topics": [
+    "release"
+   ],
+   "why": [
+    "Frontier release / original system"
+   ],
+   "date": "2026-12-26",
+   "url": "https://github.com/langchain-ai/langchain/releases/tag/langchain-core%3D%3D1.9.7",
+   "id": "b99996242ea9"
+  },
+  {
+   "src": "release",
+   "sev": "high",
    "title": "nvidia/NVIDIA-Nemotron-Labs-Dory2.0-4B-GGUF",
-   "sum": "Trending model · 349 likes · text-generation",
+   "sum": "Trending model · 421 likes · text-generation",
    "topics": [
     "model"
    ],
@@ -1038,7 +1040,7 @@
    "src": "release",
    "sev": "high",
    "title": "nvidia/Nemotron-Labs-Cascade-3-30B-A3B",
-   "sum": "Trending model · 1104 likes · text-generation",
+   "sum": "Trending model · 1182 likes · text-generation",
    "topics": [
     "model"
    ],
@@ -1082,25 +1084,6 @@
    "date": "2026-12-18",
    "url": "https://github.com/langchain-ai/langgraph/releases/tag/1.3.5",
    "id": "c92d5e146b85"
-  },
-  {
-   "src": "release",
-   "sev": "high",
-   "title": "langchain-ai/langgraph langgraph-prebuilt==1.2.0",
-   "sum": "Changes since prebuilt==1.1.3 release(prebuilt): 1.2.0, langgraph 1.3.5 ( #10228 ) feat(prebuilt): name the tool call in the config ToolNode runs a tool with ( #10192 ) release(langgraph): 1.3.4 ( #10208 ) release(checkpoint): 4.4.1 ( #10207 ) release(checkpoint): 4.4.0, checkpoint-conformance 0.0.3 ( #10136 ) chore(deps-dev): bump ty fro",
-   "topics": [
-    "release",
-    "checkpoint",
-    "sdk",
-    "langgraph"
-   ],
-   "why": [
-    "Frontier release / original system",
-    "Agent harness / eval / infra"
-   ],
-   "date": "2026-12-18",
-   "url": "https://github.com/langchain-ai/langgraph/releases/tag/prebuilt%3D%3D1.2.0",
-   "id": "ef389ea73c1e"
   }
  ]
 }
