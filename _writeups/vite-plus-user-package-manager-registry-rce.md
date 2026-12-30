@@ -32,7 +32,8 @@ code execution on the current release.
 
 Reported privately on 2026-12-02, fixed in Vite+ v1.11.1, published as
 [GHSA-9hp4-wvx6-pwcw](https://github.com/voidzero-dev/vite-plus/security/advisories/GHSA-9hp4-wvx6-pwcw)
-on 2026-12-18 (High, CVSS 7.8, CWE-494 and CWE-829, no CVE assigned).
+on 2026-12-18 (High, CVSS 7.8, CWE-494 and CWE-829), and later tracked as
+`CVE-2026-162180`.
 
 ## Background
 
@@ -179,5 +180,10 @@ embedded keys.
 ## Disclosure
 
 Public advisory:
-[GHSA-9hp4-wvx6-pwcw](https://github.com/voidzero-dev/vite-plus/security/advisories/GHSA-9hp4-wvx6-pwcw).
+[GHSA-9hp4-wvx6-pwcw](https://github.com/voidzero-dev/vite-plus/security/advisories/GHSA-9hp4-wvx6-pwcw),
+tracked as
+[CVE-2026-162180](https://www.cve.org/CVERecord?id=CVE-2026-162180). Fix: commit
+[`cecf60c`](https://github.com/voidzero-dev/vite-plus/commit/cecf60c2694cf091c6b7dd0eb64da648a9b0d601)
+in [PR #3936](https://github.com/voidzero-dev/vite-plus/pull/3936), released in
+[v1.11.1](https://github.com/voidzero-dev/vite-plus/releases/tag/v1.11.1).
 Related prior fix: CVE-2026-137191 (GHSA-5qr3-w62x-jmwx).
