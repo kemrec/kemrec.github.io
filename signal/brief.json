@@ -1,5 +1,5 @@
 {
- "generated": "2027-01-01T14:00:44+00:00",
+ "generated": "2027-01-02T12:42:45+00:00",
  "meta": {
   "questions": [
    {
@@ -175,6 +175,48 @@
    "date": "2027-01-01",
    "url": "https://embracethered.com/blog/posts/2026/becoming-an-ai-hacker-and-breaking-the-frontier/",
    "id": "c6c320b0bf78"
+  },
+  {
+   "src": "airt",
+   "sev": "crit",
+   "title": "2026 in LLMs: The year of tools in a loop",
+   "sum": "2026 was an extraordinary year for LLMs. The AI labs found a business model which scored Anthropic a trillion dollar IPO. Agents are a useful category of software now. The practice of software development has been transformed almost beyond recognition - saying that 95% of your code was written by AI is no longer surprising. Deep Blue came",
+   "topics": [
+    "model",
+    "models",
+    "release",
+    "released",
+    "introducing",
+    "open-weight",
+    "frontier",
+    "framework",
+    "gpt",
+    "chatgpt",
+    "claude",
+    "gemini",
+    "qwen",
+    "sora",
+    "alignment",
+    "agent",
+    "agents",
+    "agentic",
+    "eval",
+    "evals",
+    "evaluation",
+    "benchmark",
+    "benchmarks",
+    "multi-agent",
+    "agent-framework",
+    "workflow"
+   ],
+   "why": [
+    "Frontier release / original system",
+    "AI red teaming / attack & defense",
+    "Agent harness / eval / infra"
+   ],
+   "date": "2027-01-01",
+   "url": "https://simonwillison.net/2027/Jan/1/2026-in-llms/",
+   "id": "5fa7cba1192f"
   },
   {
    "src": "airt",
@@ -386,31 +428,6 @@
    "date": "2026-12-13",
    "url": "https://simonwillison.net/2026/Dec/13/astra-is-a-beast/",
    "id": "b1bd2caef67b"
-  },
-  {
-   "src": "airt",
-   "sev": "high",
-   "title": "GPT-6.3 Astra",
-   "sum": "GPT-6.3 Astra Presumably OpenAI's last flagship model of 2026? It looks like it's a really good one. OpenAI's self-reported benchmarks are strong: On Terminal-Bench 4.1, GPT‑6.3 Astra scores higher than both Gemini 4 Neon and Claude Fable 5.2, at one-tenth of Fable’s cost per task. Artificial Analysis still rate Fable 5.2 Max a point ahea",
-   "topics": [
-    "model",
-    "models",
-    "release",
-    "introducing",
-    "frontier",
-    "gpt",
-    "chatgpt",
-    "claude",
-    "gemini",
-    "benchmarks"
-   ],
-   "why": [
-    "Frontier release / original system",
-    "Agent harness / eval / infra"
-   ],
-   "date": "2026-12-11",
-   "url": "https://simonwillison.net/2026/Dec/11/gpt-63-astra/",
-   "id": "6a1d69375e46"
   },
   {
    "src": "paper",
@@ -743,7 +760,7 @@
    "why": [
     "Agent harness / eval / infra"
    ],
-   "date": "2026-12-30",
+   "date": "2026-12-31",
    "url": "https://huggingface.co/blog/agentic-resource-discovery",
    "id": "520a4c5638fc"
   },
@@ -816,7 +833,7 @@
    "src": "release",
    "sev": "high",
    "title": "facebook/stem-fission",
-   "sum": "Trending model · 406 likes · audio-to-audio",
+   "sum": "Trending model · 473 likes · audio-to-audio",
    "topics": [
     "model"
    ],
@@ -831,7 +848,7 @@
    "src": "release",
    "sev": "high",
    "title": "nvidia/NVIDIA-Nemotron-Labs-Dory2.0-4B-GGUF",
-   "sum": "Trending model · 765 likes · text-generation",
+   "sum": "Trending model · 820 likes · text-generation",
    "topics": [
     "model"
    ],
